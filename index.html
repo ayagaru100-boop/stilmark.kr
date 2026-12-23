@@ -310,6 +310,10 @@ ol,ul{padding:0;list-style:none}
 .wc-media--poster img{object-fit:contain;object-position:50% 50%}
 .work-card:hover .wc-media--poster img{transform:none}
 .work-card:hover .wc-media--photo img{transform:scale(1.035)}
+/* wide panorama (LG유플러스 강남) — full wall strip kept visible on a matching wall-tone field */
+.wc-media--wide{background:#beb9b0}
+.wc-media--wide img{object-fit:contain;object-position:50% 50%}
+.work-card:hover .wc-media--wide img{transform:none}
 .wc-duo{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--black);height:clamp(440px,56vw,900px)}
 .wc-duo figure{position:relative;overflow:hidden;background:#F5F5F5}
 .wc-duo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 50%;transition:transform 1.4s var(--ease)}
@@ -489,6 +493,9 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
 .modal-media.modal-media--poster{background:#F5F5F5;grid-template-columns:1fr}
 .modal-media.modal-media--poster figure{background:#F5F5F5}
 .modal-media.modal-media--poster figure img{object-fit:contain;aspect-ratio:1000/656}
+.modal-media.modal-media--wide{background:#beb9b0}
+.modal-media.modal-media--wide figure{background:#beb9b0}
+.modal-media.modal-media--wide figure img{aspect-ratio:2000/538;object-fit:contain}
 .modal-media--ph{display:block;background:var(--black)}
 .modal-media .modal-ph{height:clamp(300px,44vw,520px);width:100%}
 .modal-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3.6vw,64px);padding:clamp(24px,3.4vw,56px) clamp(20px,3.4vw,56px) clamp(28px,3.6vw,60px)}
@@ -608,6 +615,8 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   .modal-media figure.modal-fig--full{grid-column:auto}
   .modal-media:not(.modal-media--3) figure img{aspect-ratio:4/5}
   .modal-media.modal-media--single figure img{aspect-ratio:16/10}
+  .modal-media.modal-media--wide figure img{aspect-ratio:2000/538}
+  .wc-media--photo.wc-media--wide{aspect-ratio:2000/538}
   .modal-media--3 figure:first-child img{aspect-ratio:4/3}
   .modal-media--3 figure:not(:first-child) img{aspect-ratio:1/1}
   .modal-meta > div{grid-template-columns:82px minmax(0,1fr)}
@@ -814,10 +823,10 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   <!-- 01 UNDEFINED (featured) -->
   <article class="work-feature work-tile" data-work="undefined" tabindex="0" role="button" aria-label="UNDEFINED — 규정되지 않은 · 상세 보기">
     <div class="wf-media">
-      <figure class="wf-poster">
+      <figure>
         <picture>
-          <source type="image/webp" srcset="assets/work-undefined-poster.webp">
-          <img src="assets/work-undefined-poster.jpg" alt="《UNDEFINED — 규정되지 않은》 전시 포스터 — 김윤섭·정하눅 작가 대담, 백선경 모더레이터, 2026.12.18 갤러리 호튼" width="1400" height="1629" loading="lazy" decoding="async">
+          <source type="image/webp" srcset="assets/work-undefined-talk-01.webp">
+          <img src="assets/work-undefined-talk-01.jpg" alt="《UNDEFINED — 규정되지 않은》 '작가와의 대화' 현장 — 화면에 작품을 띄우고 청중에게 설명하는 블랙 수트의 작가" width="1000" height="1164" loading="lazy" decoding="async">
         </picture>
       </figure>
       <figure>
@@ -854,16 +863,11 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
 
     <!-- 03 LG유플러스 강남 -->
     <article class="work-card work-card--half work-tile" data-work="lgu" tabindex="0" role="button" aria-label="LG유플러스 강남 · 상세 보기">
-      <div class="wc-media ph ph--lgu" aria-hidden="true">
-        <div class="ph-foot"><span class="ph-idx">03 / Archive</span></div>
-        <div>
-          <span class="ph-ko">LG유플러스</span>
-          <span class="ph-city">강남</span>
-        </div>
-        <div class="ph-foot">
-          <span class="ph-en">LG U+ — Gangnam</span>
-          <span class="ph-en">전시작품 소싱</span>
-        </div>
+      <div class="wc-media wc-media--photo wc-media--wide">
+        <picture>
+          <source type="image/webp" srcset="assets/archive-lgu-gangnam.webp">
+          <img src="assets/archive-lgu-gangnam.jpg" alt="LG유플러스 강남 '일상틈' 전시 전경 — 붉은 줄무늬 작업, 버건디·레드 작업, 화이트 모노톤 작업 3점이 걸린 흰 벽면" width="2000" height="538" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="work-meta">
         <span class="w-idx">03</span>
@@ -1165,7 +1169,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
       id:'undefined', num:'01', title:'UNDEFINED — 규정되지 않은',
       meta:[['Client','Gallery Haughton'],['Scope','Exhibition / Reception'],['Year','2026'],['Artists','김윤섭 · 정하눅 (Kim Yunseob & Jung Hanuk)'],['Moderator','백선경 (Baek Sunkyung) — Art Advisor & Moderator'],['Program','Artist Conversation · VIP Private Reception · Shinsegae Curator Docent Program']],
       copy:['갤러리 호튼의 《UNDEFINED — 규정되지 않은》 전시 VIP 리셉션에서 Artist Conversation을 모더레이팅했습니다. 김윤섭·정하눅 두 작가의 작업 세계를 조명하고, 신세계 큐레이터 도슨트 프로그램과 함께한 작품 소개·큐레이터 대담·자유로운 질의응답으로 진행되었습니다.','2026. 12. 18. FRI 6:30 PM · 갤러리 호튼 · By Invitation Only · Edition No. 01'],
-      images:[['assets/work-undefined-poster.webp','assets/work-undefined-poster.jpg','《UNDEFINED — 규정되지 않은》 전시 포스터 — 김윤섭·정하눅 작가 대담, 백선경 모더레이터'],['assets/work-undefined-stand.webp','assets/work-undefined-stand.jpg','STILMARK ART LEAVES A MARK 전시 스탠드 사인']]
+      images:[['assets/work-undefined-talk-01.webp','assets/work-undefined-talk-01.jpg','《UNDEFINED — 규정되지 않은》 \'작가와의 대화\' 현장 — 화면에 작품을 띄우고 청중에게 설명하는 블랙 수트의 작가'],['assets/work-undefined-talk-02.webp','assets/work-undefined-talk-02.jpg','《UNDEFINED — 규정되지 않은》 \'작가와의 대화\' 현장 — 모자를 쓴 작가가 화면 앞에서 이야기하는 모습'],['assets/work-undefined-poster.webp','assets/work-undefined-poster.jpg','《UNDEFINED — 규정되지 않은》 전시 포스터 — 김윤섭·정하눅 작가 대담, 백선경 모더레이터'],['assets/work-undefined-stand.webp','assets/work-undefined-stand.jpg','STILMARK ART LEAVES A MARK 전시 스탠드 사인']]
     },
     {
       id:'hansome', num:'02', title:'한섬하우스 제주 — 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』',
@@ -1176,7 +1180,8 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
     {
       id:'lgu', num:'03', title:'LG유플러스 강남',
       meta:[['Client','LG유플러스 (LG U+)'],['Scope','Corporate Space · 전시작품 소싱'],['Year','Archive'],['Focus','강남 \'일상틈\' 전시 참여']],
-      copy:['LG유플러스 강남 공간에서 열린 \'일상틈\' 전시에 전시작품 소싱으로 참여했습니다.']
+      copy:['LG유플러스 강남 공간에서 열린 \'일상틈\' 전시에 전시작품 소싱으로 참여했습니다.'],
+      images:[['assets/archive-lgu-gangnam.webp','assets/archive-lgu-gangnam.jpg','LG유플러스 강남 \'일상틈\' 전시 전경 — 붉은 줄무늬 작업, 버건디·레드 작업, 화이트 모노톤 작업 3점이 걸린 흰 벽면']]
     },
     {
       id:'nda', num:'04', title:'국내 주요 금융사 (NDA 비공개)',
@@ -1267,7 +1272,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
     w.copy.forEach(function(t){ var p = document.createElement('p'); p.textContent = t; modalCopy.appendChild(p); });
 
     if (w.images && w.images.length){
-      modalMedia.className = 'modal-media' + (w.images.length === 3 ? ' modal-media--3' : (w.images.length === 1 ? ' modal-media--single' : '')) + (w.id === 'vipgift' ? ' modal-media--studio' : '') + (w.id === 'wolfkahn' ? ' modal-media--poster' : '');
+      modalMedia.className = 'modal-media' + (w.images.length === 3 ? ' modal-media--3' : (w.images.length === 1 ? ' modal-media--single' : '')) + (w.id === 'vipgift' ? ' modal-media--studio' : '') + (w.id === 'wolfkahn' ? ' modal-media--poster' : '') + (w.id === 'lgu' ? ' modal-media--wide' : '');
       buildImages(w.images);
     } else {
       var tile = document.querySelector('[data-work="' + w.id + '"] .ph');
