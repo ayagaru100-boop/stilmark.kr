@@ -265,7 +265,7 @@ ol,ul{padding:0;list-style:none}
 
 .work-tile{cursor:pointer;-webkit-tap-highlight-color:transparent}
 .wf-media{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--black);border-top:var(--line)}
-.wf-media figure{position:relative;overflow:hidden;background:#d9dadb;height:clamp(480px,58.2vw,1120px)}
+.wf-media figure{position:relative;overflow:hidden;background:#d9dadb;aspect-ratio:4/5;max-height:1400px}
 .wf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform 1.4s var(--ease)}
 .work-feature:hover .wf-media img{transform:scale(1.03)}
 .wf-media figure.wf-poster{background:#fff}
@@ -484,7 +484,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
 .modal-media figure.modal-fig--full{grid-column:1/-1}
 .modal-media--3 figure:first-child img{aspect-ratio:1536/1024}
 .modal-media--3 figure:not(:first-child) img{aspect-ratio:1/1}
-.modal-media:not(.modal-media--3) figure img{aspect-ratio:1760/2048}
+.modal-media:not(.modal-media--3) figure img{aspect-ratio:4/5}
 .modal-media--3{grid-template-columns:repeat(2,minmax(0,1fr))}
 .modal-media--single{grid-template-columns:1fr}
 .modal-media.modal-media--single figure img{aspect-ratio:16/10;object-fit:cover}
@@ -543,7 +543,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   .svc-media{order:-1;min-height:0;height:clamp(300px,56vw,560px)}
   .svc-body{padding:clamp(24px,4.4vw,48px) var(--gutter) clamp(28px,4vw,52px)}
   .wf-media{grid-template-columns:1fr}
-  .wf-media figure{height:auto;aspect-ratio:1760/2048}
+  .wf-media figure{height:auto;aspect-ratio:4/5}
   .wf-media figure:last-child{aspect-ratio:1086/1415}
   .wf-media img{object-position:50% 28%}
   .work-meta,.work-card .work-meta{padding:14px var(--gutter)}
@@ -591,7 +591,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   .svc-title{font-size:clamp(1.9rem,8vw,3rem)}
   .svc-title br{display:none}
   .svc-list li{grid-template-columns:1fr;gap:2px}
-  .wf-media figure{aspect-ratio:1760/2048}
+  .wf-media figure{aspect-ratio:4/5}
   .wf-media figure:last-child{aspect-ratio:1086/1415}
   .w-title{font-size:1.15rem;flex:1 1 100%;order:2}
   .w-info{order:3;flex:1 1 100%}
@@ -806,8 +806,8 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
     </div>
     <figure class="svc-media">
       <picture>
-        <source type="image/webp" srcset="assets/archive-interallia.webp">
-        <img src="assets/archive-interallia.jpg" alt="2013 인터알리아 갤러리 전시 전경" width="1000" height="878" loading="lazy" decoding="async">
+        <source type="image/webp" srcset="assets/svc-03-artist-talk.webp">
+        <img src="assets/svc-03-artist-talk.jpg" alt="2026 작가와의 대화 — 프라이빗 아트 살롱 현장" width="942" height="718" loading="lazy" decoding="async">
       </picture>
     </figure>
   </article>
@@ -827,7 +827,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
       <figure>
         <picture>
           <source type="image/webp" srcset="assets/work-undefined-talk-01.webp">
-          <img src="assets/work-undefined-talk-01.jpg" alt="《UNDEFINED — 규정되지 않은》 '작가와의 대화' 현장 — 화면에 작품을 띄우고 청중에게 설명하는 블랙 수트의 작가" width="1000" height="1164" loading="lazy" decoding="async">
+          <img src="assets/work-undefined-talk-01.jpg" alt="《UNDEFINED — 규정되지 않은》 '작가와의 대화' 현장 — 화면에 작품을 띄우고 청중에게 설명하는 블랙 수트의 작가" width="1200" height="1500" loading="lazy" decoding="async">
         </picture>
       </figure>
       <figure>
