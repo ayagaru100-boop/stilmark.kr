@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
 <title>STILMARK — B2B ART IP SOLUTION · Curating contemporary art for corporate and public spaces</title>
 <meta name="description" content="STILMARK(스틸마크) — B2B 아트 IP 솔루션. 검증된 대가·하이엔드 작가의 창작이 기업과 공간의 자산이 되도록 연결합니다. 기업 사옥·라운지·면세점·호텔 전시 기획, VIP 아트 기프트 &amp; IP, 원화 자문.">
 <meta name="theme-color" content="#000000">
@@ -190,45 +191,23 @@ ol,ul{padding:0;list-style:none}
 .stats > div{padding:16px 14px 0 0}
 .stats > div + div{padding-left:16px;border-left:var(--line-soft)}
 .stats b{display:block;font-size:clamp(2rem,3.3vw,3.6rem);font-weight:600;letter-spacing:-.04em;line-height:1}
+.stats b.stats-phrase{font-size:clamp(1.3rem,2.05vw,2.3rem);letter-spacing:-.02em;line-height:1.1;padding-top:clamp(.45rem,.8vw,.86rem)}
 .stats span{display:block;margin-top:8px;font-size:11.5px;line-height:1.5;color:#3a3a3a;letter-spacing:.01em;word-break:keep-all}
 
-.about-material{display:grid;grid-template-columns:5fr 7fr;border-top:var(--line)}
-.plaque{position:relative;overflow:hidden;background:var(--silver);height:100%;min-height:600px}
-.plaque img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
-.material{
-  display:flex;flex-direction:column;gap:clamp(16px,1.8vw,28px);
-  padding:clamp(26px,4.4vw,80px) var(--gutter) clamp(30px,5vw,88px) clamp(26px,4.4vw,80px);
-}
-.material-title{
-  font-size:clamp(1.9rem,3.5vw,4rem);line-height:1.0;font-weight:600;letter-spacing:-.025em;text-transform:uppercase;
-}
-.material-body{font-size:14px;line-height:1.85;color:#262626;max-width:52ch;word-break:keep-all}
-.mat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(10px,1.6vw,28px);row-gap:clamp(14px,1.8vw,28px);margin-top:clamp(4px,1vw,14px)}
-.mat img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#f2f2f2}
-.mat figcaption{display:flex;flex-direction:column;gap:3px;border-top:var(--line);margin-top:10px;padding-top:9px}
-.mat-en{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
-.mat-ko{font-size:12px;color:#4a4a4a;line-height:1.45;word-break:keep-all}
-
-.palette-meta{
-  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-  padding:12px var(--gutter);border-top:var(--line);
-  font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#333;
-}
-.palette{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:var(--line);border-bottom:var(--line)}
-.pal{
-  height:clamp(104px,11.5vw,188px);padding:14px clamp(14px,1.8vw,28px) 14px;
-  display:flex;flex-direction:column;justify-content:space-between;
-  border-left:1px solid rgba(0,0,0,.28);
-}
-.pal:first-child{border-left:none}
-.pal--silver{background:var(--silver);color:var(--black)}
-.pal--titanium{background:var(--titanium);color:var(--black)}
-.pal--gunmetal{background:var(--gunmetal);color:var(--white);border-left-color:rgba(255,255,255,.25)}
-.pal--carbon{background:var(--carbon);color:var(--white);border-left-color:rgba(255,255,255,.25)}
-.pal-idx{font-size:10.5px;letter-spacing:.14em;opacity:.75}
-.pal-foot{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
-.pal-name{font-size:clamp(1rem,1.5vw,1.5rem);font-weight:600;letter-spacing:.02em;text-transform:uppercase}
-.pal-hex{font-size:11px;letter-spacing:.12em;font-weight:500}
+/* process — how we work */
+.process{border-top:var(--line);background:var(--white);color:var(--black)}
+.process-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:clamp(20px,4vw,72px);padding:clamp(38px,5.6vw,96px) var(--gutter) clamp(26px,3.6vw,56px)}
+.process-title{font-size:clamp(2.2rem,6vw,6.4rem);line-height:.88;font-weight:600;letter-spacing:-.03em;text-transform:uppercase}
+.process-ko{font-size:clamp(14px,1.3vw,19px);line-height:1.65;color:#262626;max-width:38ch;justify-self:end;word-break:keep-all}
+.process-ko b{display:block;margin-bottom:10px;font-size:12px;letter-spacing:.08em;font-weight:600;color:#555}
+.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:var(--line);border-bottom:var(--line)}
+.process-step{display:flex;flex-direction:column;min-height:clamp(240px,22vw,320px);padding:clamp(20px,2.4vw,36px) clamp(16px,2.2vw,34px) clamp(24px,3vw,46px);border-left:var(--line-soft)}
+.process-step:first-child{border-left:none}
+.ps-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ps-idx{font-size:11px;letter-spacing:.14em;font-weight:600}
+.ps-en{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:#555}
+.ps-ko{margin-top:auto;padding-top:clamp(32px,3.4vw,60px);font-size:clamp(1.55rem,2.5vw,2.6rem);line-height:1.05;font-weight:600;letter-spacing:-.025em}
+.ps-desc{margin-top:12px;font-size:12.5px;line-height:1.7;color:#3a3a3a;word-break:keep-all;max-width:26ch}
 
 /* ---------- services ---------- */
 .services{background:var(--white);color:var(--black)}
@@ -246,7 +225,7 @@ ol,ul{padding:0;list-style:none}
 .svc--01 .svc-media{background:#b9bcc0}
 .svc--01 .svc-media img{object-position:50% 50%}
 .svc--02 .svc-media{background:#0a0a0a}
-.svc--02 .svc-media img{object-position:50% 10%}
+.svc--02 .svc-media img{object-position:50% 50%}
 .svc--03 .svc-media{background:#000}
 .svc--03 .svc-media img{object-position:50% 50%}
 .svc-body{
@@ -257,7 +236,7 @@ ol,ul{padding:0;list-style:none}
 .svc-idx{font-size:clamp(2.2rem,4vw,4.4rem);line-height:.85;font-weight:300;letter-spacing:-.03em}
 .svc-tag{color:#555;padding-top:6px}
 .svc--dark .svc-tag,.svc--dark .svc-note{color:var(--titanium)}
-.svc-title{font-size:clamp(2rem,3.7vw,4.3rem);line-height:.98;font-weight:600;letter-spacing:-.03em;text-transform:uppercase}
+.svc-title{font-size:clamp(2rem,3.7vw,4.3rem);line-height:1.04;font-weight:600;letter-spacing:-.03em;text-transform:uppercase}
 .svc-ko{margin-top:clamp(14px,1.5vw,24px);font-size:clamp(1.02rem,1.4vw,1.48rem);line-height:1.55;font-weight:500;letter-spacing:-.01em;word-break:keep-all;max-width:30ch}
 .svc-list{border-top:1px solid rgba(0,0,0,.35)}
 .svc--dark .svc-list{border-top-color:rgba(255,255,255,.35)}
@@ -289,6 +268,9 @@ ol,ul{padding:0;list-style:none}
 .wf-media figure{position:relative;overflow:hidden;background:#d9dadb;height:clamp(480px,58.2vw,1120px)}
 .wf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform 1.4s var(--ease)}
 .work-feature:hover .wf-media img{transform:scale(1.03)}
+.wf-media figure.wf-poster{background:#fff}
+.wf-media figure.wf-poster img{object-fit:contain;object-position:50% 50%}
+.work-feature:hover .wf-media figure.wf-poster img{transform:none}
 
 .work-meta{
   display:flex;align-items:baseline;gap:6px 20px;flex-wrap:wrap;
@@ -324,6 +306,9 @@ ol,ul{padding:0;list-style:none}
 .wc-media--photo{position:relative;overflow:hidden;background:#d9dadb;flex:1 1 auto;min-height:280px}
 .wc-media--photo picture{position:absolute;inset:0;display:block}
 .wc-media--photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transition:transform 1.4s var(--ease)}
+.wc-media--poster{background:#F5F5F5}
+.wc-media--poster img{object-fit:contain;object-position:50% 50%}
+.work-card:hover .wc-media--poster img{transform:none}
 .work-card:hover .wc-media--photo img{transform:scale(1.035)}
 .wc-duo{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--black);height:clamp(440px,56vw,900px)}
 .wc-duo figure{position:relative;overflow:hidden;background:#F5F5F5}
@@ -343,14 +328,14 @@ ol,ul{padding:0;list-style:none}
 .ph-en{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;line-height:1.6}
 .ph-idx{font-size:11px;letter-spacing:.14em;font-weight:500}
 
-.ph--hansome{background:linear-gradient(180deg,#D3D5D7 0%,#c3c6c9 100%);color:var(--black)}
+.ph--hansome{background:linear-gradient(180deg,var(--silver) 0%,#c3c6c9 100%);color:var(--black)}
 .ph--hansome::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(66,71,76,0) 0,rgba(66,71,76,0) calc(8.333% - 1px),rgba(66,71,76,.5) calc(8.333% - 1px),rgba(66,71,76,.5) 8.333%);pointer-events:none}
 .ph--hansome::after{content:"";position:absolute;left:0;right:0;top:55%;height:1px;background:rgba(66,71,76,.5);pointer-events:none}
 .ph--hansome .ph-ko{font-size:clamp(2.1rem,4.2vw,4.6rem);position:relative;z-index:1}
 .ph--hansome .ph-city{display:block;font-size:clamp(1.3rem,2.1vw,2.3rem);font-weight:500;letter-spacing:-.01em;position:relative;z-index:1;margin-top:4px}
 .ph--hansome .ph-foot{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;align-items:flex-end}
 
-.ph--lgu{background:linear-gradient(180deg,#4b5056 0%,#42474C 100%);color:var(--white)}
+.ph--lgu{background:linear-gradient(180deg,#4b5056 0%,var(--gunmetal) 100%);color:var(--white)}
 .ph--lgu::before{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(0deg,rgba(255,255,255,.3) 1px,transparent 1px);background-size:12.5% 50%;background-position:-1px 0;pointer-events:none}
 .ph--lgu .ph-ko{font-size:clamp(2.1rem,4.2vw,4.6rem);position:relative;z-index:1}
 .ph--lgu .ph-city{display:block;font-size:clamp(1.3rem,2.1vw,2.3rem);font-weight:500;position:relative;z-index:1;margin-top:4px}
@@ -403,7 +388,7 @@ ol,ul{padding:0;list-style:none}
 .partners{padding:clamp(28px,3.8vw,64px) var(--gutter) clamp(36px,5vw,92px);border-top:var(--line-inv)}
 .partners-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
 .partners-head span:last-child{color:var(--titanium)}
-.partners-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:var(--line-inv);margin-top:18px}
+.partners-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:var(--line-inv);margin-top:18px}
 
 /* track record (corporate consulting · collection · lectures · programs) */
 .track{border-top:var(--line-inv);padding:clamp(28px,3.8vw,64px) var(--gutter) clamp(40px,5vw,96px)}
@@ -441,6 +426,12 @@ ol,ul{padding:0;list-style:none}
   border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:6px;transition:border-color .3s var(--ease);
 }
 .contact-phone:hover{border-color:#fff}
+.contact-email{
+  display:block;width:max-content;max-width:100%;margin-top:clamp(12px,1.5vw,22px);text-decoration:none;color:var(--white);
+  font-size:clamp(1.15rem,2.1vw,2.2rem);font-weight:500;letter-spacing:-.01em;line-height:1.1;
+  border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:5px;transition:border-color .3s var(--ease);word-break:break-all;
+}
+.contact-email:hover{border-color:#fff}
 .contact-list{border-top:var(--line-inv);align-self:start}
 .contact-list > div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:6px 18px;padding:14px 0;border-bottom:var(--line-inv);align-items:baseline}
 .contact-list dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--titanium);font-weight:500}
@@ -475,6 +466,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   background:var(--white);flex:none;
 }
 .modal-bar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#modal-bar-label{text-transform:none;letter-spacing:.08em}
 .modal-close{
   border:none;background:none;padding:4px 0;cursor:pointer;letter-spacing:.16em;font-size:11px;
   font-weight:600;text-transform:uppercase;flex:none;
@@ -494,10 +486,13 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
 .modal-media.modal-media--studio{background:#F5F5F5}
 .modal-media.modal-media--studio figure{background:#F5F5F5;display:flex;align-items:center;justify-content:center}
 .modal-media.modal-media--studio:not(.modal-media--3) figure img{aspect-ratio:auto;width:100%;height:auto;object-fit:contain}
+.modal-media.modal-media--poster{background:#F5F5F5;grid-template-columns:1fr}
+.modal-media.modal-media--poster figure{background:#F5F5F5}
+.modal-media.modal-media--poster figure img{object-fit:contain;aspect-ratio:1000/656}
 .modal-media--ph{display:block;background:var(--black)}
 .modal-media .modal-ph{height:clamp(300px,44vw,520px);width:100%}
 .modal-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3.6vw,64px);padding:clamp(24px,3.4vw,56px) clamp(20px,3.4vw,56px) clamp(28px,3.6vw,60px)}
-.modal-body h3{font-size:clamp(1.6rem,2.8vw,2.9rem);line-height:1.05;font-weight:600;letter-spacing:-.025em;text-transform:uppercase}
+.modal-body h3{font-size:clamp(1.6rem,2.8vw,2.9rem);line-height:1.05;font-weight:600;letter-spacing:-.025em}
 .modal-copy{display:flex;flex-direction:column;gap:14px;margin-top:16px}
 .modal-copy p{font-size:14.5px;line-height:1.85;color:#262626;word-break:keep-all}
 .modal-copy p + p{font-size:12.5px;color:#555;letter-spacing:.01em}
@@ -520,18 +515,22 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   .track-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .track-col:nth-child(3){padding-left:0;border-left:none}
   .track-col:nth-child(3),.track-col:nth-child(4){border-top:var(--line-inv);margin-top:20px}
-  .partners-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .partner:nth-child(4){padding-left:0;border-left:none}
-  .partner:nth-child(4),.partner:nth-child(5){border-top:var(--line-inv);margin-top:18px}
-  .partner:nth-child(4){padding-top:20px}
-  .partner:nth-child(5){padding-top:20px}
+  .partners-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partner:nth-child(odd){padding-left:0;border-left:none}
+  .partner:nth-child(even){padding-left:20px;border-left:var(--line-inv)}
+  .partner:nth-child(n+3){border-top:var(--line-inv);margin-top:18px;padding-top:20px}
 }
 @media (max-width:980px){
   .about-lede{grid-template-columns:1fr;gap:clamp(22px,4vw,40px)}
   .about-word{font-size:clamp(4rem,16vw,10rem)}
   .about-word span{display:inline}
   .about-word span+span::before{content:""}
-  .about-material{grid-template-columns:1fr}
+  .process-head{grid-template-columns:1fr;align-items:start;gap:16px}
+  .process-ko{justify-self:start;max-width:46ch}
+  .process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .process-step{min-height:0}
+  .process-step:nth-child(odd){border-left:none}
+  .process-step:nth-child(n+3){border-top:var(--line-soft)}
   .svc{grid-template-columns:1fr;min-height:0}
   .svc-media{order:-1;min-height:0;height:clamp(300px,56vw,560px)}
   .svc-body{padding:clamp(24px,4.4vw,48px) var(--gutter) clamp(28px,4vw,52px)}
@@ -541,7 +540,6 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   .wf-media img{object-position:50% 28%}
   .work-meta,.work-card .work-meta{padding:14px var(--gutter)}
   .work-card--full,.work-card--half,.work-card--third,.work-card--wide,.work-card--c4,.work-card--c5,.work-card--c6,.work-card--c7{grid-column:span 12}
-  .plaque{height:auto;min-height:0;aspect-ratio:1024/1100;max-height:720px}
   .work-card--half .ph,.work-card--third .ph,.work-card--wide .ph{height:clamp(300px,52vw,520px)}
   .wc-media--photo{flex:none;min-height:0;aspect-ratio:16/9}
   .work-grid--archive .wc-media--photo{height:auto;aspect-ratio:16/10}
@@ -576,14 +574,12 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   .stats > div + div{padding-left:0;border-left:none}
   .stats b{font-size:2rem;flex:none;min-width:74px}
   .stats span{margin-top:0}
-  .material{padding:clamp(22px,5vw,40px) var(--gutter) clamp(26px,5vw,44px)}
-  .palette{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .pal{height:clamp(96px,24vw,150px);border-left:none;border-top:1px solid rgba(0,0,0,.28)}
-  .pal:nth-child(1),.pal:nth-child(2){border-top:none}
-  .pal:nth-child(even){border-left:1px solid rgba(0,0,0,.28)}
-  .pal--gunmetal,.pal--carbon{border-top-color:rgba(255,255,255,.25)}
-  .pal--gunmetal{border-left:none}
-  .pal--carbon{border-left-color:rgba(255,255,255,.25)}
+  .process-grid{grid-template-columns:1fr}
+  .process-step{border-left:none;border-top:var(--line-soft);padding:20px var(--gutter) 24px}
+  .process-step:first-child{border-top:none}
+  .process-step + .process-step{border-top:var(--line-soft)}
+  .ps-ko{padding-top:22px}
+  .ps-desc{max-width:40ch}
   .svc-title{font-size:clamp(1.9rem,8vw,3rem)}
   .svc-title br{display:none}
   .svc-list li{grid-template-columns:1fr;gap:2px}
@@ -651,11 +647,11 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   <div class="hero-inner">
     <div class="hero-top">
       <span>STILMARK — B2B ART IP SOLUTION</span>
-      <span>SEOUL · EST. 2025</span>
+      <span>PANGYO · SEOUL · EST. 2025</span>
     </div>
     <div class="hero-word-block">
       <h1 class="hero-wordmark" aria-label="STILMARK"><img src="assets/hero-wordmark.svg" alt="STILMARK" width="1367" height="151" decoding="async"></h1>
-      <p class="hero-ko reveal" data-delay="1">B2B 아트 IP 솔루션</p>
+      <p class="hero-ko reveal" data-delay="1">기업 공간의 전시와 VIP 아트 선물을 기획합니다.</p>
     </div>
     <div class="hero-bottom">
       <div class="hero-copy reveal" data-delay="1">
@@ -682,54 +678,43 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
       <p class="about-body reveal" data-delay="3">스틸마크는 25년 이상 현대미술 전시 기획과 컬렉션 자문 경력을 가진 백선경 대표의 B2B 아트 IP 솔루션입니다. 대학 교수진과 미술관 전시 이력으로 검증한 작가 풀, 기업·금융권 레퍼런스를 바탕으로 기업 사옥과 라운지, 면세점, 호텔의 전시와 VIP 아트 기프트, 원화 자문을 한 팀이 끝까지 맡습니다.</p>
       <dl class="stats reveal" data-delay="3">
         <div><dt><b>25+</b></dt><dd><span>현대미술 전시 기획·아트 자문 경력 (년)</span></dd></div>
-        <div><dt><b>313%</b></dt><dd><span>와디즈 아트 리빙 펀딩 달성률</span></dd></div>
-        <div><dt><b>2025</b></dt><dd><span>STILMARK 설립 · Seoul</span></dd></div>
+        <div><dt><b class="stats-phrase">B2B · VIP</b></dt><dd><span>기업·공간 전시 · VIP 아트 프로그램</span></dd></div>
+        <div><dt><b>2025</b></dt><dd><span>STILMARK 설립 · PANGYO, SEOUL</span></dd></div>
       </dl>
     </div>
   </div>
 
-  <div class="about-material">
-    <figure class="plaque reveal">
-      <picture>
-        <source type="image/webp" srcset="assets/about-plaque.webp">
-        <img src="assets/about-plaque.jpg" alt="브러시드 스틸에 각인된 STILMARK 명판" width="1024" height="1502" loading="lazy" decoding="async">
-      </picture>
-    </figure>
-    <div class="material">
-      <p class="eyebrow reveal">Identity / Material</p>
-      <h3 class="material-title reveal" data-delay="1">The STILMARK<br>Material</h3>
-      <p class="material-body reveal" data-delay="2">스틸마크의 아이덴티티는 브러시드 스틸의 표면, 블랙, 그리고 코발트 블루 판화에서 시작합니다. 브랜드의 모든 접점은 이 금속과 색의 규칙 위에 놓입니다.</p>
-      <div class="mat-grid">
-        <figure class="mat reveal">
-          <picture><source type="image/webp" srcset="assets/material-brushed-steel.webp"><img src="assets/material-brushed-steel.jpg" alt="브러시드 스틸 재질 샘플" width="380" height="284" loading="lazy" decoding="async"></picture>
-          <figcaption><span class="mat-en">01 — Brushed Steel</span><span class="mat-ko">에디션 박스와 명판의 표면</span></figcaption>
-        </figure>
-        <figure class="mat reveal" data-delay="1">
-          <picture><source type="image/webp" srcset="assets/material-mirror-chrome.webp"><img src="assets/material-mirror-chrome.jpg" alt="미러 크롬 재질 샘플" width="380" height="284" loading="lazy" decoding="async"></picture>
-          <figcaption><span class="mat-en">02 — Mirror Chrome</span><span class="mat-ko">빛을 반사하는 유동적 금속</span></figcaption>
-        </figure>
-        <figure class="mat reveal" data-delay="1">
-          <picture><source type="image/webp" srcset="assets/material-matte-titanium.webp"><img src="assets/material-matte-titanium.jpg" alt="매트 티타늄 재질 샘플" width="380" height="260" loading="lazy" decoding="async"></picture>
-          <figcaption><span class="mat-en">03 — Matte Titanium</span><span class="mat-ko">차분한 무광의 질감</span></figcaption>
-        </figure>
-        <figure class="mat reveal" data-delay="2">
-          <picture><source type="image/webp" srcset="assets/material-blackened-steel.webp"><img src="assets/material-blackened-steel.jpg" alt="블랙닝 스틸 재질 샘플" width="380" height="200" loading="lazy" decoding="async"></picture>
-          <figcaption><span class="mat-en">04 — Blackened Steel</span><span class="mat-ko">짙은 흑색으로 마감한 금속</span></figcaption>
-        </figure>
+  <div class="process" aria-labelledby="process-title">
+    <div class="process-head">
+      <div>
+        <p class="eyebrow reveal">Process / How We Work</p>
+        <h3 class="process-title reveal" data-delay="1" id="process-title">HOW WE<br>WORK</h3>
       </div>
+      <p class="process-ko reveal" data-delay="2"><b>상담 → 작품 제안 → 설치 → 오프닝</b>네 단계로, 문의부터 오프닝까지 한 팀이 끝까지 맡습니다.</p>
     </div>
+    <ol class="process-grid">
+      <li class="process-step reveal">
+        <div class="ps-top"><span class="ps-idx">01</span><span class="ps-en">Consultation</span></div>
+        <h4 class="ps-ko">상담</h4>
+        <p class="ps-desc">공간의 목적과 예산, 원하는 방향을 듣고 프로젝트를 정리합니다.</p>
+      </li>
+      <li class="process-step reveal" data-delay="1">
+        <div class="ps-top"><span class="ps-idx">02</span><span class="ps-en">Proposal</span></div>
+        <h4 class="ps-ko">작품 제안</h4>
+        <p class="ps-desc">검증된 작가 풀에서 공간에 맞는 작품과 전시안을 제안합니다.</p>
+      </li>
+      <li class="process-step reveal" data-delay="2">
+        <div class="ps-top"><span class="ps-idx">03</span><span class="ps-en">Installation</span></div>
+        <h4 class="ps-ko">설치</h4>
+        <p class="ps-desc">작품 수급과 반입, 공간 연출과 설치를 현장에서 챙깁니다.</p>
+      </li>
+      <li class="process-step reveal" data-delay="3">
+        <div class="ps-top"><span class="ps-idx">04</span><span class="ps-en">Opening</span></div>
+        <h4 class="ps-ko">오프닝</h4>
+        <p class="ps-desc">오프닝과 VIP 리셉션, 프로그램 운영까지 마무리합니다.</p>
+      </li>
+    </ol>
   </div>
-
-  <div class="palette-meta">
-    <span>Palette — Official Color System (2026)</span>
-    <span>Pure White #FFFFFF · Pure Black #000000</span>
-  </div>
-  <ul class="palette" aria-label="STILMARK 공식 컬러 팔레트">
-    <li class="pal pal--silver"><span class="pal-idx">01</span><div class="pal-foot"><span class="pal-name">Silver</span><span class="pal-hex">#D3D5D7</span></div></li>
-    <li class="pal pal--titanium"><span class="pal-idx">02</span><div class="pal-foot"><span class="pal-name">Titanium</span><span class="pal-hex">#969A9E</span></div></li>
-    <li class="pal pal--gunmetal"><span class="pal-idx">03</span><div class="pal-foot"><span class="pal-name">Gunmetal</span><span class="pal-hex">#42474C</span></div></li>
-    <li class="pal pal--carbon"><span class="pal-idx">04</span><div class="pal-foot"><span class="pal-name">Carbon</span><span class="pal-hex">#121212</span></div></li>
-  </ul>
 </section>
 
 <!-- ================= SERVICES ================= -->
@@ -744,7 +729,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
     <div class="svc-body">
       <div class="svc-top"><span class="svc-idx">01</span><span class="svc-tag">Service 01 / 03</span></div>
       <div class="svc-main">
-        <h3 class="svc-title reveal" id="svc1-title">SPACE &amp;<br>EXHIBITION</h3>
+        <h3 class="svc-title reveal" id="svc1-title">SPACE &amp; <br>EXHIBITION</h3>
         <p class="svc-ko reveal" data-delay="1">기업 사옥·라운지·면세점·호텔 전시 기획 및 공간 큐레이션</p>
       </div>
       <ul class="svc-list reveal" data-delay="2">
@@ -753,14 +738,14 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
         <li><b>Retail &amp; Hospitality</b><span>면세점·호텔·리테일 공간 연출</span></li>
       </ul>
       <div class="svc-foot reveal" data-delay="2">
-        <p class="svc-note">Selected — 한섬하우스 제주 · LG유플러스 강남 · 롯데백화점</p>
+        <p class="svc-note">Selected — 한섬하우스 제주 랑방골프 론칭 × 장준석 개인전 · LG유플러스 강남 전시작품 소싱 · 롯데백화점</p>
         <a class="svc-link" href="#contact">Enquire <span aria-hidden="true">↗</span></a>
       </div>
     </div>
     <figure class="svc-media">
       <picture>
-        <source type="image/webp" srcset="assets/svc-01-envelope.webp">
-        <img src="assets/svc-01-envelope.jpg" alt="브러시드 스틸 엔벨로프에 담긴 STILMARK 카드" width="1122" height="1220" loading="lazy" decoding="async">
+        <source type="image/webp" srcset="assets/archive-fantasiless.webp">
+        <img src="assets/archive-fantasiless.jpg" alt="한섬하우스 제주점 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』 전시 전경" width="1000" height="524" loading="lazy" decoding="async">
       </picture>
     </figure>
   </article>
@@ -768,14 +753,14 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   <article class="svc svc--02 svc--dark" aria-labelledby="svc2-title">
     <figure class="svc-media">
       <picture>
-        <source type="image/webp" srcset="assets/svc-02-poster-dark.webp">
-        <img src="assets/svc-02-poster-dark.jpg" alt="블랙 텍스처 바탕의 STILMARK 포스터" width="1024" height="1536" loading="lazy" decoding="async">
+        <source type="image/webp" srcset="assets/vip-gift-moonjar.webp">
+        <img src="assets/vip-gift-moonjar.jpg" alt="블랙 새틴 라이닝 박스에 담긴 자개 달항아리 오브제 — VIP 아트 기프트 패키징" width="1200" height="1500" loading="lazy" decoding="async">
       </picture>
     </figure>
     <div class="svc-body">
       <div class="svc-top"><span class="svc-idx">02</span><span class="svc-tag">Service 02 / 03</span></div>
       <div class="svc-main">
-        <h3 class="svc-title reveal" id="svc2-title">VIP ART<br>GIFT &amp; IP</h3>
+        <h3 class="svc-title reveal" id="svc2-title">VIP ART <br>GIFT &amp; IP</h3>
         <p class="svc-ko reveal" data-delay="1">VIP 리텐션 맞춤 아트 기프트·한정판 에디션·브랜드 IP 콜라보레이션</p>
       </div>
       <ul class="svc-list reveal" data-delay="2">
@@ -785,7 +770,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
         <li><b>Private Commission</b><span>비공개 VIP 아트 기프트·패키징</span></li>
       </ul>
       <div class="svc-foot reveal" data-delay="2">
-        <p class="svc-note">Proven — 와디즈 아트 리빙 펀딩 313% 달성</p>
+        <p class="svc-note">Proven — Private Commission · Limited Edition · Brand IP</p>
         <a class="svc-link" href="#contact">Enquire <span aria-hidden="true">↗</span></a>
       </div>
     </div>
@@ -811,8 +796,8 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
     </div>
     <figure class="svc-media">
       <picture>
-        <source type="image/webp" srcset="assets/svc-03-poster-grid.webp">
-        <img src="assets/svc-03-poster-grid.jpg" alt="ART LEAVES A MARK — STILMARK 미니멀 블랙 그리드 포스터" width="1254" height="1236" loading="lazy" decoding="async">
+        <source type="image/webp" srcset="assets/archive-interallia.webp">
+        <img src="assets/archive-interallia.jpg" alt="2013 인터알리아 갤러리 전시 전경" width="1000" height="878" loading="lazy" decoding="async">
       </picture>
     </figure>
   </article>
@@ -829,7 +814,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   <!-- 01 UNDEFINED (featured) -->
   <article class="work-feature work-tile" data-work="undefined" tabindex="0" role="button" aria-label="UNDEFINED — 규정되지 않은 · 상세 보기">
     <div class="wf-media">
-      <figure>
+      <figure class="wf-poster">
         <picture>
           <source type="image/webp" srcset="assets/work-undefined-poster.webp">
           <img src="assets/work-undefined-poster.jpg" alt="《UNDEFINED — 규정되지 않은》 전시 포스터 — 김윤섭·정하눅 작가 대담, 백선경 모더레이터, 2026.12.18 갤러리 호튼" width="1400" height="1629" loading="lazy" decoding="async">
@@ -852,16 +837,16 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
 
   <div class="work-grid">
     <!-- 02 한섬하우스 제주 -->
-    <article class="work-card work-card--half work-tile" data-work="hansome" tabindex="0" role="button" aria-label="한섬하우스 제주 · 상세 보기">
+    <article class="work-card work-card--half work-tile" data-work="hansome" tabindex="0" role="button" aria-label="한섬하우스 제주 — 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』 · 상세 보기">
       <div class="wc-media wc-media--photo">
         <picture>
           <source type="image/webp" srcset="assets/archive-fantasiless.webp">
-          <img src="assets/archive-fantasiless.jpg" alt="한섬하우스 제주점 랑방골프 론칭 기념 전시 — 장준석 개인전 『꽃이 피다 / Fantasiless』 전경" width="1000" height="524" loading="lazy" decoding="async">
+          <img src="assets/archive-fantasiless.jpg" alt="한섬하우스 제주점 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』 전경" width="1000" height="524" loading="lazy" decoding="async">
         </picture>
       </div>
       <div class="work-meta">
         <span class="w-idx">02</span>
-        <h3 class="w-title">한섬하우스 제주</h3>
+        <h3 class="w-title">한섬하우스 제주 — 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』</h3>
         <span class="w-info"><span>Corporate Space</span><span>Exhibition / Curation</span><span>2023</span></span>
         <span class="w-view">View <i aria-hidden="true">↗</i></span>
       </div>
@@ -870,20 +855,20 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
     <!-- 03 LG유플러스 강남 -->
     <article class="work-card work-card--half work-tile" data-work="lgu" tabindex="0" role="button" aria-label="LG유플러스 강남 · 상세 보기">
       <div class="wc-media ph ph--lgu" aria-hidden="true">
-        <div class="ph-foot"><span class="ph-idx">03 / Archive</span><span class="ph-en">Field photo pending</span></div>
+        <div class="ph-foot"><span class="ph-idx">03 / Archive</span></div>
         <div>
           <span class="ph-ko">LG유플러스</span>
           <span class="ph-city">강남</span>
         </div>
         <div class="ph-foot">
           <span class="ph-en">LG U+ — Gangnam</span>
-          <span class="ph-en">Space · Art Directing</span>
+          <span class="ph-en">전시작품 소싱</span>
         </div>
       </div>
       <div class="work-meta">
         <span class="w-idx">03</span>
         <h3 class="w-title">LG유플러스 강남</h3>
-        <span class="w-info"><span>Corporate Space</span><span>Space / Art Directing</span><span>Archive</span></span>
+        <span class="w-info"><span>Corporate Space</span><span>전시작품 소싱</span><span>Archive</span></span>
         <span class="w-view">View <i aria-hidden="true">↗</i></span>
       </div>
     </article>
@@ -991,7 +976,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
 
     <!-- 09 현대백화점 무역센터 토파즈홀 -->
     <article class="work-card work-card--c6 work-tile" data-work="wolfkahn" tabindex="0" role="button" aria-label="현대백화점 무역센터 토파즈홀 — Wolf Kahn · 상세 보기">
-      <div class="wc-media wc-media--photo">
+      <div class="wc-media wc-media--photo wc-media--poster">
         <picture>
           <source type="image/webp" srcset="assets/archive-wolf-kahn.webp">
           <img src="assets/archive-wolf-kahn.jpg" alt="현대백화점 무역센터 8주년 기념 토파즈홀 8F — Wolf Kahn 전시 포스터" width="1000" height="656" loading="lazy" decoding="async">
@@ -1000,23 +985,23 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
       <div class="work-meta">
         <span class="w-idx">09</span>
         <h3 class="w-title">현대백화점 무역센터 — Wolf Kahn</h3>
-        <span class="w-info"><span>Department Store</span><span>Exhibition · Topaz Hall 8F</span><span>Archive</span></span>
+        <span class="w-info"><span>Department Store</span><span>Exhibition · Topaz Hall 8F</span><span>2008</span></span>
         <span class="w-view">View <i aria-hidden="true">↗</i></span>
       </div>
     </article>
 
-    <!-- 10 최정화 작가 해외전시 -->
-    <article class="work-card work-card--c6 work-tile" data-work="choi" tabindex="0" role="button" aria-label="최정화 작가 해외전시 연계 및 매니지먼트 · 상세 보기">
+    <!-- 10 최정화 작가 매니징 -->
+    <article class="work-card work-card--c6 work-tile" data-work="choi" tabindex="0" role="button" aria-label="최정화 작가 매니징 — 해외 아트페어·전시 등 · 상세 보기">
       <div class="wc-media wc-media--photo">
         <picture>
           <source type="image/webp" srcset="assets/archive-choi-jeonghwa.webp">
-          <img src="assets/archive-choi-jeonghwa.jpg" alt="최정화 작가의 대형 연꽃 설치 작품 — 해외 전시 현장" width="1000" height="642" loading="lazy" decoding="async">
+          <img src="assets/archive-choi-jeonghwa.jpg" alt="최정화 작가의 대형 연꽃 설치 작품 — 해외 아트페어·전시 현장" width="1000" height="642" loading="lazy" decoding="async">
         </picture>
       </div>
       <div class="work-meta">
         <span class="w-idx">10</span>
-        <h3 class="w-title">최정화 작가 해외전시</h3>
-        <span class="w-info"><span>Artist Management</span><span>Overseas Exhibition</span><span>Archive</span></span>
+        <h3 class="w-title">최정화 작가 매니징 — 해외 아트페어·전시 등</h3>
+        <span class="w-info"><span>Artist Management</span><span>해외 아트페어 · 전시</span></span>
         <span class="w-view">View <i aria-hidden="true">↗</i></span>
       </div>
     </article>
@@ -1049,17 +1034,16 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   <div class="partners">
     <div class="partners-head"><span>Partners &amp; Brands</span><span>함께한 기업과 브랜드</span></div>
     <ol class="partners-grid">
-      <li class="partner"><span class="p-idx">01</span><p class="p-name">한섬하우스</p><p class="p-en">The Handsome House</p><p class="p-desc">제주점 전시 · VIP 고객 프로그램</p></li>
-      <li class="partner"><span class="p-idx">02</span><p class="p-name">LG유플러스</p><p class="p-en">LG U+</p><p class="p-desc">강남 '일상틈' 전시 참여</p></li>
-      <li class="partner"><span class="p-idx">03</span><p class="p-name">WADIZ 313%</p><p class="p-en">Art Living Funding</p><p class="p-desc">와디즈 아트 리빙 펀딩 달성률 313%</p></li>
-      <li class="partner"><span class="p-idx">04</span><p class="p-name">Gallery Haughton</p><p class="p-en">UNDEFINED</p><p class="p-desc">《UNDEFINED》 VIP 리셉션 · Artist Conversation</p></li>
-      <li class="partner"><span class="p-idx">05</span><p class="p-name">NDA 금융 파트너</p><p class="p-en">Confidential</p><p class="p-desc">국내 주요 금융사 비공개 VIP 프로그램</p></li>
+      <li class="partner"><span class="p-idx">01</span><p class="p-name">한섬하우스</p><p class="p-en">The Handsome House</p><p class="p-desc">제주점 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』</p></li>
+      <li class="partner"><span class="p-idx">02</span><p class="p-name">LG유플러스</p><p class="p-en">LG U+</p><p class="p-desc">강남 '일상틈' 전시 · 전시작품 소싱</p></li>
+      <li class="partner"><span class="p-idx">03</span><p class="p-name">Gallery Haughton</p><p class="p-en">UNDEFINED</p><p class="p-desc">《UNDEFINED》 VIP 리셉션 · Artist Conversation</p></li>
+      <li class="partner"><span class="p-idx">04</span><p class="p-name">NDA 금융 파트너</p><p class="p-en">Confidential</p><p class="p-desc">국내 주요 금융사 비공개 VIP 프로그램</p></li>
     </ol>
   </div>
 
   <div class="track">
     <div class="partners-head"><span>Track Record — Corporate &amp; Collections</span><span>기업 아트컨설팅 · 컬렉션 · 강연</span></div>
-    <div class="track-highlight"><b>Highlight</b><span>한섬하우스 랑방골프 론칭 기념 전시 — SNS 피드백 100여 개 달성</span></div>
+    <div class="track-highlight"><b>Highlight</b><span>한섬하우스 제주 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』 — SNS 피드백 100여 개 달성</span></div>
     <div class="track-grid">
       <div class="track-col">
         <span class="p-idx">01</span>
@@ -1068,7 +1052,6 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
           <li><b>현대제철 본사</b>회의실 기물 · 사진작가 구성수 협업 프로젝트</li>
           <li><b>CJ제일제당 본사</b>로비 미디어아티스트 프로젝트</li>
           <li><b>대림산업 공공미술팀</b>공공미술 사례 연구 및 제안서</li>
-          <li><b>아모레퍼시픽 사진비엔날레</b>연구 및 제안 (가안)</li>
         </ul>
       </div>
       <div class="track-col">
@@ -1120,8 +1103,10 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
       <h2 id="contact-title" class="reveal">LET'S<br>TALK.</h2>
       <p class="contact-ko reveal" data-delay="1">기업·공간·VIP 프로젝트를 함께 설계합니다.</p>
       <a class="contact-phone reveal" data-delay="2" href="tel:+821048617511">010-4861-7511</a>
+      <a class="contact-email reveal" data-delay="3" href="mailto:dovo@dovo.kr">dovo@dovo.kr</a>
     </div>
     <dl class="contact-list reveal" data-delay="1">
+      <div><dt>Email</dt><dd><a href="mailto:dovo@dovo.kr">dovo@dovo.kr</a></dd></div>
       <div><dt>Brand</dt><dd>스틸마크 (STILMARK) · 백선경 대표</dd></div>
       <div><dt>Business</dt><dd>도보(DOVO) · 사업자등록번호 833-34-01573</dd></div>
       <div><dt>Phone</dt><dd><a href="tel:+821048617511">010-4861-7511</a></dd></div>
@@ -1183,15 +1168,15 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
       images:[['assets/work-undefined-poster.webp','assets/work-undefined-poster.jpg','《UNDEFINED — 규정되지 않은》 전시 포스터 — 김윤섭·정하눅 작가 대담, 백선경 모더레이터'],['assets/work-undefined-stand.webp','assets/work-undefined-stand.jpg','STILMARK ART LEAVES A MARK 전시 스탠드 사인']]
     },
     {
-      id:'hansome', num:'02', title:'한섬하우스 제주',
-      meta:[['Client','한섬하우스 (THE HANDSOME HOUSE) — 제주점'],['Scope','Corporate Space · Exhibition / Curation'],['Year','2023. 03'],['Exhibition','장준석 개인전 『꽃이 피다 / Fantasiless』'],['Occasion','랑방골프 론칭 기념 전시기획']],
-      copy:['2023년 한섬하우스 제주점 랑방골프 론칭 기념 전시를 기획했습니다. 장준석 작가의 개인전 『꽃이 피다 / Fantasiless』를 제주점 공간에 맞춰 연출했습니다.','전시 기간 SNS 인증 이벤트를 함께 운영해 피드백 100여 개를 달성했습니다.'],
-      images:[['assets/archive-fantasiless.webp','assets/archive-fantasiless.jpg','한섬하우스 제주점 랑방골프 론칭 기념 전시 — 장준석 개인전 『꽃이 피다 / Fantasiless』']]
+      id:'hansome', num:'02', title:'한섬하우스 제주 — 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』',
+      meta:[['Client','한섬하우스 (THE HANDSOME HOUSE) — 제주점'],['Scope','Corporate Space · Exhibition / Curation'],['Year','2023. 03'],['Exhibition','랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』']],
+      copy:['2023년 한섬하우스 제주점에서 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』를 기획·연출했습니다.','전시 기간 SNS 인증 이벤트를 함께 운영해 피드백 100여 개를 달성했습니다.'],
+      images:[['assets/archive-fantasiless.webp','assets/archive-fantasiless.jpg','한섬하우스 제주점 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』']]
     },
     {
       id:'lgu', num:'03', title:'LG유플러스 강남',
-      meta:[['Client','LG유플러스 (LG U+)'],['Scope','Corporate Space · Space / Art Directing'],['Year','Archive'],['Focus','강남 \'일상틈\' 전시 참여']],
-      copy:['LG유플러스 강남 공간에서 열린 \'일상틈\' 전시에 참여했습니다.','현장 사진은 아카이브 후 공개됩니다.']
+      meta:[['Client','LG유플러스 (LG U+)'],['Scope','Corporate Space · 전시작품 소싱'],['Year','Archive'],['Focus','강남 \'일상틈\' 전시 참여']],
+      copy:['LG유플러스 강남 공간에서 열린 \'일상틈\' 전시에 전시작품 소싱으로 참여했습니다.']
     },
     {
       id:'nda', num:'04', title:'국내 주요 금융사 (NDA 비공개)',
@@ -1223,15 +1208,15 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
     },
     {
       id:'wolfkahn', num:'09', title:'현대백화점 무역센터 — Wolf Kahn',
-      meta:[['Client','현대백화점 무역센터'],['Scope','Department Store · Exhibition — Topaz Hall 8F'],['Year','Archive'],['Focus','8주년 기념 전시 · Wolf Kahn']],
+      meta:[['Client','현대백화점 무역센터'],['Scope','Department Store · Exhibition — Topaz Hall 8F'],['Year','2008'],['Focus','8주년 기념 전시 · Wolf Kahn']],
       copy:['현대백화점 무역센터 8주년 기념으로 토파즈홀 8F에서 열린 추상표현주의 거장 Wolf Kahn 전시입니다.'],
       images:[['assets/archive-wolf-kahn.webp','assets/archive-wolf-kahn.jpg','현대백화점 무역센터 8주년 기념 토파즈홀 8F — Wolf Kahn 전시 포스터']]
     },
     {
-      id:'choi', num:'10', title:'최정화 작가 해외전시',
-      meta:[['Client','최정화 작가'],['Scope','Artist Management · Overseas Exhibition'],['Year','Archive'],['Focus','해외전시 연계 및 매니지먼트']],
-      copy:['최정화 작가의 해외 전시 연계와 매니지먼트를 맡았습니다. 대형 설치 작품의 해외 전시 기획과 현장 운영을 함께했습니다.'],
-      images:[['assets/archive-choi-jeonghwa.webp','assets/archive-choi-jeonghwa.jpg','최정화 작가의 대형 연꽃 설치 작품 — 해외 전시 현장']]
+      id:'choi', num:'10', title:'최정화 작가 매니징 — 해외 아트페어·전시 등',
+      meta:[['Client','최정화 작가'],['Scope','Artist Management · 해외 아트페어·전시 등'],['Focus','해외 아트페어·전시 연계 및 매니징']],
+      copy:['최정화 작가의 해외 아트페어·전시 연계와 매니징을 맡았습니다. 대형 설치 작품의 해외 전시 기획과 현장 운영을 함께했습니다.'],
+      images:[['assets/archive-choi-jeonghwa.webp','assets/archive-choi-jeonghwa.jpg','최정화 작가의 대형 연꽃 설치 작품 — 해외 아트페어·전시 현장']]
     }
   ];
   var TOTAL = ('0' + WORKS.length).slice(-2);
@@ -1282,7 +1267,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
     w.copy.forEach(function(t){ var p = document.createElement('p'); p.textContent = t; modalCopy.appendChild(p); });
 
     if (w.images && w.images.length){
-      modalMedia.className = 'modal-media' + (w.images.length === 3 ? ' modal-media--3' : (w.images.length === 1 ? ' modal-media--single' : '')) + (w.id === 'vipgift' ? ' modal-media--studio' : '');
+      modalMedia.className = 'modal-media' + (w.images.length === 3 ? ' modal-media--3' : (w.images.length === 1 ? ' modal-media--single' : '')) + (w.id === 'vipgift' ? ' modal-media--studio' : '') + (w.id === 'wolfkahn' ? ' modal-media--poster' : '');
       buildImages(w.images);
     } else {
       var tile = document.querySelector('[data-work="' + w.id + '"] .ph');
