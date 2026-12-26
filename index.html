@@ -223,7 +223,7 @@ ol,ul{padding:0;list-style:none}
 .ps-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .ps-idx{font-size:11px;letter-spacing:.14em;font-weight:600}
 .ps-en{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:#555}
-.ps-ko{margin-top:auto;padding-top:clamp(32px,3.4vw,60px);font-size:clamp(1.55rem,2.5vw,2.6rem);line-height:1.05;font-weight:600;letter-spacing:-.025em}
+.ps-ko{margin-top:auto;padding-top:clamp(32px,3.4vw,60px);font-size:clamp(1.55rem,2.5vw,2.6rem);line-height:1.05;font-weight:600;letter-spacing:-.025em;word-break:keep-all}
 .ps-desc{margin-top:12px;font-size:12.5px;line-height:1.7;color:#3a3a3a;word-break:keep-all;max-width:26ch}
 
 /* ---------- services ---------- */
@@ -414,6 +414,8 @@ ol,ul{padding:0;list-style:none}
 .partners-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:var(--line-inv);margin-top:18px}
 
 /* track record (corporate consulting · collection · lectures · programs) */
+.track-sec{background:var(--carbon);color:var(--white)}
+.track-sec .section-head{border-top:var(--line-inv)}
 .track{border-top:var(--line-inv);padding:clamp(28px,3.8vw,64px) var(--gutter) clamp(40px,5vw,96px)}
 .track-highlight{display:flex;justify-content:space-between;align-items:baseline;gap:10px 24px;flex-wrap:wrap;border-top:var(--line-inv);border-bottom:var(--line-inv);margin-top:18px;padding:14px 0;font-size:13px;letter-spacing:.01em;color:#d5d7d9;line-height:1.55}
 .track-highlight b{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--white);font-weight:600;flex:none}
@@ -694,7 +696,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   <div class="hero-inner">
     <div class="hero-top">
       <span>STILMARK — B2B ART IP SOLUTION</span>
-      <span>PANGYO · SEOUL · EST. 2025</span>
+      <span>PANGYO · SOUTH KOREA · EST. 2025</span>
     </div>
     <div class="hero-word-block">
       <h1 class="hero-wordmark" aria-label="STILMARK"><img src="assets/hero-wordmark.svg" alt="STILMARK" width="1367" height="151" decoding="async"></h1>
@@ -726,7 +728,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
       <dl class="stats reveal" data-delay="3">
         <div><dt><b>25+</b></dt><dd><span>현대미술 전시 기획·아트 자문 경력 (년)</span></dd></div>
         <div><dt><b class="stats-phrase">B2B · VIP</b></dt><dd><span>기업·공간 전시 · VIP 아트 프로그램</span></dd></div>
-        <div><dt><b>2025</b></dt><dd><span>STILMARK 설립 · PANGYO, SEOUL</span></dd></div>
+        <div><dt><b>2025</b></dt><dd><span>STILMARK 설립 · PANGYO, SOUTH KOREA</span></dd></div>
       </dl>
     </div>
   </div>
@@ -737,28 +739,28 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
         <p class="eyebrow reveal">Process / How We Work</p>
         <h3 class="process-title reveal" data-delay="1" id="process-title">HOW WE<br>WORK</h3>
       </div>
-      <p class="process-ko reveal" data-delay="2"><b>상담 → 작품 제안 → 설치 → 오프닝</b>네 단계로, 문의부터 오프닝까지 한 팀이 끝까지 맡습니다.</p>
+      <p class="process-ko reveal" data-delay="2"><b>프로젝트 상담 → 작가 선정 및 기획 → 콘텐츠·공간·제품 제작 → 실행 및 운영 관리</b>네 단계로, 문의부터 실행·운영까지 한 팀이 끝까지 맡습니다.</p>
     </div>
     <ol class="process-grid">
       <li class="process-step reveal">
         <div class="ps-top"><span class="ps-idx">01</span><span class="ps-en">Consultation</span></div>
-        <h4 class="ps-ko">상담</h4>
-        <p class="ps-desc">공간의 목적과 예산, 원하는 방향을 듣고 프로젝트를 정리합니다.</p>
+        <h4 class="ps-ko">프로젝트 상담</h4>
+        <p class="ps-desc">공간의 목적과 대상, 예산, 원하는 방향을 듣고 프로젝트 범위를 정리합니다.</p>
       </li>
       <li class="process-step reveal" data-delay="1">
-        <div class="ps-top"><span class="ps-idx">02</span><span class="ps-en">Proposal</span></div>
-        <h4 class="ps-ko">작품 제안</h4>
-        <p class="ps-desc">검증된 작가 풀에서 공간에 맞는 작품과 전시안을 제안합니다.</p>
+        <div class="ps-top"><span class="ps-idx">02</span><span class="ps-en">Curation &amp; Strategy</span></div>
+        <h4 class="ps-ko">작가 선정 및 기획</h4>
+        <p class="ps-desc">검증된 작가 풀에서 목적에 맞는 작가를 선정하고, 전시·콘텐츠·기프트·프로그램 기획안을 제안합니다.</p>
       </li>
       <li class="process-step reveal" data-delay="2">
-        <div class="ps-top"><span class="ps-idx">03</span><span class="ps-en">Installation</span></div>
-        <h4 class="ps-ko">설치</h4>
-        <p class="ps-desc">작품 수급과 반입, 공간 연출과 설치를 현장에서 챙깁니다.</p>
+        <div class="ps-top"><span class="ps-idx">03</span><span class="ps-en">Production</span></div>
+        <h4 class="ps-ko">콘텐츠·공간·제품 제작</h4>
+        <p class="ps-desc">작품 수급과 콘텐츠·공간 연출·리미티드 에디션 제작을 맡고, 반입과 설치까지 현장에서 챙깁니다.</p>
       </li>
       <li class="process-step reveal" data-delay="3">
-        <div class="ps-top"><span class="ps-idx">04</span><span class="ps-en">Opening</span></div>
-        <h4 class="ps-ko">오프닝</h4>
-        <p class="ps-desc">오프닝과 VIP 리셉션, 프로그램 운영까지 마무리합니다.</p>
+        <div class="ps-top"><span class="ps-idx">04</span><span class="ps-en">Delivery &amp; Management</span></div>
+        <h4 class="ps-ko">실행 및 운영 관리</h4>
+        <p class="ps-desc">오프닝과 VIP 프로그램 운영, 인도 후 운영 관리까지 마무리합니다.</p>
       </li>
     </ol>
   </div>
@@ -1051,39 +1053,9 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   <p class="work-note">대표 및 운영사 도보(DOVO)의 주요 프로젝트 수행 이력을 포함합니다.</p>
 </section>
 
-<!-- ================= PRESS ================= -->
-<section class="press dark" id="press" aria-labelledby="press-title">
-  <div class="section-head"><span>04 / Press &amp; Recognition</span><span>Media · Partners</span></div>
-  <div class="press-intro">
-    <h2 id="press-title" class="reveal">IN THE<br>PRESS.</h2>
-    <p class="reveal" data-delay="1">언론 보도와 함께한 기업·브랜드 레퍼런스.</p>
-  </div>
-
-  <div class="press-main">
-    <article class="press-feature">
-      <div class="press-kicker"><span>Featured — 보도</span><span>2025.09.12 · 일간스포츠</span></div>
-      <blockquote class="press-quote reveal">“큐레이터 출신 베테랑 아트딜러 백선경 도보 대표”</blockquote>
-      <p class="press-line reveal" data-delay="1">「2025 마곡리빙디자인페어」(코엑스마곡) 참가 — 일간스포츠가 보도한 현장 소식입니다.</p>
-      <a class="press-link reveal" data-delay="2" href="https://isplus.com/article/view/isp202509110162" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">↗</span></a>
-    </article>
-    <figure class="press-media">
-      <picture>
-        <source type="image/webp" srcset="assets/press-emblem.webp">
-        <img src="assets/press-emblem.jpg" alt="STILMARK 원형 엠블럼" width="1254" height="1254" loading="lazy" decoding="async">
-      </picture>
-    </figure>
-  </div>
-
-  <div class="partners">
-    <div class="partners-head"><span>Partners &amp; Brands</span><span>함께한 기업과 브랜드</span></div>
-    <ol class="partners-grid">
-      <li class="partner"><span class="p-idx">01</span><p class="p-name">한섬하우스</p><p class="p-en">The Handsome House</p><p class="p-desc">제주점 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』</p></li>
-      <li class="partner"><span class="p-idx">02</span><p class="p-name">LG유플러스</p><p class="p-en">LG U+</p><p class="p-desc">강남 '창조의 경계 : AI와 인간 그리고 예술' 전시 · 전시작품 소싱</p></li>
-      <li class="partner"><span class="p-idx">03</span><p class="p-name">Gallery Horton</p><p class="p-en">UNDEFINED</p><p class="p-desc">《UNDEFINED》 VIP 리셉션 · Artist Conversation</p></li>
-      <li class="partner"><span class="p-idx">04</span><p class="p-name">NDA 금융 파트너</p><p class="p-en">Confidential</p><p class="p-desc">국내 주요 금융사 비공개 VIP 프로그램</p></li>
-    </ol>
-  </div>
-
+<!-- ================= TRACK RECORD ================= -->
+<section class="track-sec dark" id="track" aria-label="Track Record — Corporate &amp; Collections">
+  <div class="section-head"><span>04 / Track Record</span><span>Corporate · Collections · Lectures</span></div>
   <div class="track">
     <div class="partners-head"><span>Track Record — Corporate &amp; Collections</span><span>기업 아트컨설팅 · 컬렉션 · 강연</span></div>
     <div class="track-highlight"><b>Highlight</b><span>한섬하우스 제주 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』 — SNS 피드백 100여 개 달성</span></div>
@@ -1132,6 +1104,40 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   </div>
 </section>
 
+<!-- ================= PRESS ================= -->
+<section class="press dark" id="press" aria-labelledby="press-title">
+  <div class="section-head"><span>05 / Press &amp; Recognition</span><span>Media · Partners</span></div>
+  <div class="press-intro">
+    <h2 id="press-title" class="reveal">IN THE<br>PRESS.</h2>
+    <p class="reveal" data-delay="1">언론 보도와 함께한 기업·브랜드 레퍼런스.</p>
+  </div>
+
+  <div class="press-main">
+    <article class="press-feature">
+      <div class="press-kicker"><span>Featured — 보도</span><span>2025.09.12 · 일간스포츠</span></div>
+      <blockquote class="press-quote reveal">“큐레이터 출신 베테랑 아트딜러 백선경 도보 대표”</blockquote>
+      <p class="press-line reveal" data-delay="1">「2025 마곡리빙디자인페어」(코엑스마곡) 참가 — 일간스포츠가 보도한 현장 소식입니다.</p>
+      <a class="press-link reveal" data-delay="2" href="https://isplus.com/article/view/isp202509110162" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">↗</span></a>
+    </article>
+    <figure class="press-media">
+      <picture>
+        <source type="image/webp" srcset="assets/press-emblem.webp">
+        <img src="assets/press-emblem.jpg" alt="STILMARK 원형 엠블럼" width="1254" height="1254" loading="lazy" decoding="async">
+      </picture>
+    </figure>
+  </div>
+
+  <div class="partners">
+    <div class="partners-head"><span>Partners &amp; Brands</span><span>함께한 기업과 브랜드</span></div>
+    <ol class="partners-grid">
+      <li class="partner"><span class="p-idx">01</span><p class="p-name">한섬하우스</p><p class="p-en">The Handsome House</p><p class="p-desc">제주점 랑방골프 론칭 × 장준석 개인전 『꽃이 피다 / Fantasiless』</p></li>
+      <li class="partner"><span class="p-idx">02</span><p class="p-name">LG유플러스</p><p class="p-en">LG U+</p><p class="p-desc">강남 '창조의 경계 : AI와 인간 그리고 예술' 전시 · 전시작품 소싱</p></li>
+      <li class="partner"><span class="p-idx">03</span><p class="p-name">Gallery Horton</p><p class="p-en">UNDEFINED</p><p class="p-desc">《UNDEFINED》 VIP 리셉션 · Artist Conversation</p></li>
+      <li class="partner"><span class="p-idx">04</span><p class="p-name">NDA 금융 파트너</p><p class="p-en">Confidential</p><p class="p-desc">국내 주요 금융사 비공개 VIP 프로그램</p></li>
+    </ol>
+  </div>
+</section>
+
 <!-- ================= CONTACT / FOOTER ================= -->
 <section class="contact dark" id="contact" aria-labelledby="contact-title">
   <figure class="contact-band" aria-hidden="true">
@@ -1143,7 +1149,7 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
 
   <div class="contact-main">
     <div class="contact-left">
-      <p class="eyebrow">05 / Contact</p>
+      <p class="eyebrow">06 / Contact</p>
       <h2 id="contact-title" class="reveal">LET'S<br>TALK.</h2>
       <p class="contact-ko reveal" data-delay="1">기업·공간·VIP 프로젝트를 함께 설계합니다.</p>
       <a class="contact-phone reveal" data-delay="2" href="tel:+821048617511">010-4861-7511</a>
