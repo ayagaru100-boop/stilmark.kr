@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>STILMARK — B2B ART IP SOLUTION · Curating contemporary art for corporate and public spaces</title>
+<meta name="description" content="STILMARK — B2B art IP solutions. We connect the work of established and blue-chip contemporary artists to corporate and public spaces: exhibitions for headquarters, lounges, duty-free stores and hotels, VIP art gifts &amp; IP, and advisory on original artworks.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://stilmark.kr/en/">
+<link rel="alternate" hreflang="ko" href="https://stilmark.kr/">
+<link rel="alternate" hreflang="en" href="https://stilmark.kr/en/">
+<link rel="alternate" hreflang="x-default" href="https://stilmark.kr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:site_name" content="STILMARK">
+<meta property="og:title" content="STILMARK — B2B ART IP SOLUTION">
+<meta property="og:description" content="STILMARK — B2B Art IP Solution. Curating contemporary art for corporate and public spaces. ART LEAVES A MARK.">
+<meta property="og:url" content="https://stilmark.kr/en/">
+<meta property="og:image" content="https://stilmark.kr/assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/hero-steel.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="../assets/hero-wordmark.svg" as="image" type="image/svg+xml">
+<style>
+/* ============================================================
+   STILMARK — full-bleed editorial site
+   Palette: #FFFFFF · #D3D5D7 Silver · #969A9E Titanium
+            #42474C Gunmetal · #121212 Carbon · #000000 Black
+   ============================================================ */
+@font-face{
+  font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;
+  src:url('../fonts/inter-var.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Noto Sans KR';font-style:normal;font-weight:100 900;font-display:swap;
+  src:url('../fonts/noto-sans-kr-var.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Noto Serif KR';font-style:normal;font-weight:200 900;font-display:swap;
+  src:url('../fonts/noto-serif-kr-var.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;
+  src:url('../fonts/cormorant-garamond-latin.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;
+  src:url('../fonts/cormorant-garamond-italic-latin.woff2') format('woff2');
+}
+
+:root{
+  --white:#FFFFFF;
+  --silver:#D3D5D7;
+  --titanium:#969A9E;
+  --gunmetal:#42474C;
+  --carbon:#121212;
+  --black:#000000;
+  --cobalt:#0A2E9E;
+  --header-h:64px;
+  --gutter:clamp(16px, 4vw, 72px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --line:1px solid var(--black);
+  --line-soft:1px solid rgba(0,0,0,.22);
+  --line-inv:1px solid rgba(255,255,255,.28);
+  --sans:'Inter','Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --serif:'Cormorant Garamond','Noto Serif KR',Georgia,'Times New Roman',serif;
+  --kr-serif:'Noto Serif KR','Cormorant Garamond',Georgia,serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html.modal-open,html.modal-open body{overflow:hidden}
+body{
+  margin:0;background:var(--white);color:var(--black);
+  font-family:var(--sans);font-size:15px;line-height:1.6;font-weight:400;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+picture{display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+p,h1,h2,h3,h4,figure,blockquote,dl,dd,ol,ul{margin:0}
+ol,ul{padding:0;list-style:none}
+::selection{background:var(--black);color:var(--white)}
+.dark ::selection{background:var(--white);color:var(--black)}
+:focus-visible{outline:1px solid var(--cobalt);outline-offset:3px}
+
+.skip-link{
+  position:fixed;left:-9999px;top:0;z-index:999;background:#000;color:#fff;
+  padding:12px 18px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+}
+.skip-link:focus{left:0}
+
+/* ---------- utilities ---------- */
+.eyebrow{
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;line-height:1.4;
+}
+.section-head{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  padding:14px var(--gutter);border-top:var(--line);
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;line-height:1.4;
+}
+.section-head span:last-child{text-align:right}
+.dark .section-head{border-top:var(--line-inv)}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .reveal.is-in{opacity:1;transform:none}
+.js .reveal[data-delay="1"]{transition-delay:.08s}
+.js .reveal[data-delay="2"]{transition-delay:.16s}
+.js .reveal[data-delay="3"]{transition-delay:.24s}
+
+/* ---------- header ---------- */
+.site-header{
+  position:fixed;top:0;left:0;right:0;height:var(--header-h);z-index:120;
+  background:var(--white);border-bottom:var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:0 var(--gutter);
+}
+.brand{display:inline-flex;align-items:center;height:100%;flex:none}
+.brand img{height:17px;width:auto}
+.site-nav{display:flex;align-items:center;gap:clamp(14px,2.6vw,44px)}
+.site-nav a{
+  position:relative;display:inline-block;padding:8px 0;text-decoration:none;
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+}
+.site-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:currentColor;
+  transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease);
+}
+.site-nav a:hover::after,.site-nav a:focus-visible::after,.site-nav a.is-active::after{transform:scaleX(1)}
+
+/* language switch */
+.header-right{display:flex;align-items:center;gap:clamp(12px,1.8vw,28px);min-width:0}
+.lang-switch{
+  display:flex;align-items:center;gap:7px;flex:none;
+  padding-left:clamp(12px,1.8vw,28px);border-left:1px solid rgba(0,0,0,.22);
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;line-height:1;
+}
+.lang-switch a,.lang-switch .lang-current{display:inline-block;padding:8px 0;text-decoration:none;color:rgba(0,0,0,.42);transition:color .3s var(--ease)}
+.lang-switch a:hover,.lang-switch a:focus-visible{color:var(--black)}
+.lang-switch .lang-current{color:var(--black);font-weight:700}
+.lang-switch .lang-sep{color:rgba(0,0,0,.28);font-weight:400}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;margin-top:var(--header-h);height:calc(100svh - var(--header-h));
+  min-height:600px;max-height:1120px;overflow:hidden;background:#c9cbcd;color:var(--carbon);
+}
+.hero-media{position:absolute;inset:0}
+.hero-media picture{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.12) 0%,rgba(255,255,255,0) 26%,rgba(0,0,0,0) 72%,rgba(18,18,18,.06) 100%);
+}
+.hero-inner{
+  position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;
+  padding:clamp(16px,2.2vw,30px) var(--gutter) clamp(22px,3vw,42px);
+}
+.hero-top{display:flex;justify-content:space-between;gap:16px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.hero-word-block{margin-top:clamp(10px,1.5vw,24px)}
+.hero-wordmark{line-height:0}
+.hero-wordmark img{display:block;width:100%;height:auto}
+.hero-ko{
+  margin-top:clamp(8px,1.3vw,18px);
+  font-size:clamp(1.02rem,2.15vw,2.25rem);line-height:1.1;font-weight:700;
+  letter-spacing:-.018em;color:var(--carbon);
+}
+.hero-bottom{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.hero-mark{font-size:clamp(1.55rem,3.5vw,3.9rem);line-height:.95;font-weight:600;letter-spacing:-.025em}
+.hero-sub{margin-top:clamp(10px,1.1vw,18px);font-size:clamp(13px,.98vw,16px);letter-spacing:.01em;line-height:1.5;max-width:46ch;color:#1f2124}
+.hero-side{display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;flex:none}
+.hero-scroll{
+  display:inline-flex;align-items:center;gap:8px;color:var(--carbon);text-decoration:none;
+  border-bottom:1px solid rgba(18,18,18,.7);padding-bottom:4px;
+}
+.hero-scroll span{display:inline-block;animation:scrollHint 2.4s var(--ease) infinite}
+@keyframes scrollHint{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+/* ---------- about ---------- */
+.about{background:var(--white);color:var(--black)}
+.about-lede{
+  display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);
+  gap:clamp(28px,5vw,96px);padding:clamp(40px,6.5vw,112px) var(--gutter) clamp(48px,7vw,124px);
+}
+.about-word{
+  font-size:clamp(4.2rem,10.6vw,13rem);line-height:.82;font-weight:600;
+  letter-spacing:.005em;text-transform:uppercase;align-self:start;
+}
+.about-word span{display:block}
+.about-copy{display:flex;flex-direction:column;gap:clamp(18px,2.2vw,34px);padding-top:clamp(4px,1.6vw,28px)}
+.about-ko{
+  font-size:clamp(1.5rem,2.55vw,3rem);line-height:1.34;font-weight:500;letter-spacing:-.022em;
+  word-break:keep-all;
+}
+.about-en{
+  font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(1.35rem,1.95vw,2.15rem);line-height:1.24;letter-spacing:-.005em;max-width:28ch;
+}
+.about-body{font-size:14.5px;line-height:1.88;color:#262626;max-width:58ch;word-break:keep-all}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:var(--line);margin-top:clamp(6px,1vw,18px)}
+.stats > div{padding:16px 14px 0 0}
+.stats > div + div{padding-left:16px;border-left:var(--line-soft)}
+.stats b{display:block;font-size:clamp(2rem,3.3vw,3.6rem);font-weight:600;letter-spacing:-.04em;line-height:1}
+.stats b.stats-phrase{font-size:clamp(1.3rem,2.05vw,2.3rem);letter-spacing:-.02em;line-height:1.1;padding-top:clamp(.45rem,.8vw,.86rem)}
+.stats span{display:block;margin-top:8px;font-size:11.5px;line-height:1.5;color:#3a3a3a;letter-spacing:.01em;word-break:keep-all}
+
+/* process — how we work */
+.process{border-top:var(--line);background:var(--white);color:var(--black)}
+.process-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:clamp(20px,4vw,72px);padding:clamp(38px,5.6vw,96px) var(--gutter) clamp(26px,3.6vw,56px)}
+.process-title{font-size:clamp(2.2rem,6vw,6.4rem);line-height:.88;font-weight:600;letter-spacing:-.03em;text-transform:uppercase}
+.process-ko{font-size:clamp(14px,1.3vw,19px);line-height:1.65;color:#262626;max-width:38ch;justify-self:end;word-break:keep-all}
+.process-ko b{display:block;margin-bottom:10px;font-size:12px;letter-spacing:.08em;font-weight:600;color:#555}
+.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:var(--line);border-bottom:var(--line)}
+.process-step{display:flex;flex-direction:column;min-height:clamp(240px,22vw,320px);padding:clamp(20px,2.4vw,36px) clamp(16px,2.2vw,34px) clamp(24px,3vw,46px);border-left:var(--line-soft)}
+.process-step:first-child{border-left:none}
+.ps-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ps-idx{font-size:11px;letter-spacing:.14em;font-weight:600}
+.ps-en{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:#555}
+.ps-ko{margin-top:auto;padding-top:clamp(32px,3.4vw,60px);font-size:clamp(1.55rem,2.5vw,2.6rem);line-height:1.05;font-weight:600;letter-spacing:-.025em}
+.ps-desc{margin-top:12px;font-size:12.5px;line-height:1.7;color:#3a3a3a;word-break:keep-all;max-width:26ch}
+
+/* ---------- services ---------- */
+.services{background:var(--white);color:var(--black)}
+.svc-intro{
+  display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);align-items:end;gap:clamp(20px,4vw,72px);
+  padding:clamp(40px,6.2vw,104px) var(--gutter) clamp(30px,4.4vw,64px);
+}
+.svc-intro h2{font-size:clamp(3rem,10vw,11rem);line-height:.86;font-weight:600;letter-spacing:-.035em;text-transform:uppercase}
+.svc-intro p{font-size:clamp(14px,1.3vw,19px);line-height:1.65;color:#262626;max-width:42ch;justify-self:end;padding-bottom:clamp(4px,1vw,14px);word-break:keep-all}
+.svc{display:grid;grid-template-columns:1fr 1fr;border-top:var(--line);min-height:clamp(560px,82vh,830px)}
+.svc--dark{background:var(--carbon);color:var(--white)}
+.svc-media{position:relative;overflow:hidden;background:var(--silver);min-height:380px}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease)}
+.svc:hover .svc-media img{transform:scale(1.035)}
+.svc--01 .svc-media{background:#b9bcc0}
+.svc--01 .svc-media img{object-position:50% 50%}
+.svc--02 .svc-media{background:#0a0a0a}
+.svc--02 .svc-media img{object-position:50% 50%}
+.svc--03 .svc-media{background:#000}
+.svc--03 .svc-media img{object-position:50% 50%}
+.svc-body{
+  display:flex;flex-direction:column;justify-content:space-between;gap:clamp(22px,3vw,44px);
+  padding:clamp(26px,3.6vw,64px) clamp(22px,4.2vw,80px) clamp(26px,3.4vw,60px);
+}
+.svc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.svc-idx{font-size:clamp(2.2rem,4vw,4.4rem);line-height:.85;font-weight:300;letter-spacing:-.03em}
+.svc-tag{color:#555;padding-top:6px}
+.svc--dark .svc-tag,.svc--dark .svc-note{color:var(--titanium)}
+.svc-title{font-size:clamp(2rem,3.7vw,4.3rem);line-height:1.04;font-weight:600;letter-spacing:-.03em;text-transform:uppercase}
+.svc-ko{margin-top:clamp(14px,1.5vw,24px);font-size:clamp(1.02rem,1.4vw,1.48rem);line-height:1.55;font-weight:500;letter-spacing:-.01em;word-break:keep-all;max-width:30ch}
+.svc-list{border-top:1px solid rgba(0,0,0,.35)}
+.svc--dark .svc-list{border-top-color:rgba(255,255,255,.35)}
+.svc-list li{
+  display:grid;grid-template-columns:minmax(110px,1fr) minmax(0,1.55fr);gap:4px 18px;align-items:baseline;
+  padding:12px 0;border-bottom:1px solid rgba(0,0,0,.18);
+}
+.svc--dark .svc-list li{border-bottom-color:rgba(255,255,255,.2)}
+.svc-list b{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.svc-list span{font-size:13px;line-height:1.5;color:#2b2b2b;word-break:keep-all}
+.svc--dark .svc-list span{color:#d5d7d9}
+.svc-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.svc-note{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:#555;line-height:1.65;max-width:42ch;word-break:keep-all}
+.svc-link{
+  display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:4px;white-space:nowrap;
+}
+.svc-link span{display:inline-block;transition:transform .35s var(--ease)}
+.svc-link:hover span{transform:translate(3px,-3px)}
+
+/* ---------- work ---------- */
+.work{background:var(--white);color:var(--black)}
+.work-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:clamp(20px,4vw,72px);padding:clamp(40px,6.2vw,104px) var(--gutter) clamp(30px,4.4vw,64px)}
+.work-intro h2{font-size:clamp(2.7rem,10.6vw,11.5rem);line-height:.86;font-weight:600;letter-spacing:-.035em;text-transform:uppercase}
+.work-intro p{font-size:clamp(14px,1.25vw,18px);line-height:1.65;color:#262626;max-width:42ch;justify-self:end;padding-bottom:clamp(4px,1vw,14px);word-break:keep-all}
+
+.work-tile{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.wf-media{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--black);border-top:var(--line)}
+.wf-media figure{position:relative;overflow:hidden;background:#d9dadb;aspect-ratio:4/5;max-height:1400px}
+.wf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform 1.4s var(--ease)}
+.work-feature:hover .wf-media img{transform:scale(1.03)}
+.wf-media figure.wf-poster{background:#fff}
+.wf-media figure.wf-poster img{object-fit:contain;object-position:50% 50%}
+.work-feature:hover .wf-media figure.wf-poster img{transform:none}
+
+.work-meta{
+  display:flex;align-items:baseline;gap:6px 20px;flex-wrap:wrap;
+  padding:16px var(--gutter);border-top:var(--line);border-bottom:var(--line);
+  background:var(--white);color:var(--black);transition:background .35s var(--ease),color .35s var(--ease);
+}
+.work-tile:hover .work-meta,.work-tile:focus-visible .work-meta{background:var(--black);color:var(--white)}
+.w-idx{font-size:11px;letter-spacing:.12em;font-weight:500;opacity:.55;flex:none}
+.w-title{font-size:clamp(1.08rem,1.65vw,1.7rem);line-height:1.2;font-weight:600;letter-spacing:-.012em}
+.w-info{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.72}
+.w-info span+span::before{content:"·";margin-right:12px;opacity:.6}
+.w-view{margin-left:auto;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;white-space:nowrap;flex:none}
+.w-view i{font-style:normal;display:inline-block;transition:transform .35s var(--ease)}
+.work-tile:hover .w-view i{transform:translate(3px,-3px)}
+
+.work-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1px;background:var(--black);border-top:var(--line)}
+.work-card{grid-column:span 12;display:flex;flex-direction:column;background:var(--white);color:var(--black)}
+.work-card--half{grid-column:span 6}
+.work-card--third{grid-column:span 4}
+.work-card--wide{grid-column:span 8}
+.work-card .work-meta{border-top:var(--line);border-bottom:none;flex:0 0 auto;padding:14px clamp(16px,2.2vw,32px)}
+.wc-media{position:relative;overflow:hidden;background:var(--silver)}
+.wc-media > picture,.wc-media > picture img{width:100%;height:100%}
+.work-card--half .ph{height:clamp(320px,30vw,520px)}
+.work-card--third .ph,.work-card--wide .ph{height:clamp(340px,36vw,580px)}
+.work-card--full{grid-column:span 12}
+.work-card--c4{grid-column:span 4}
+.work-card--c5{grid-column:span 5}
+.work-card--c6{grid-column:span 6}
+.work-card--c7{grid-column:span 7}
+
+/* real cropped exhibition photos */
+.wc-media--photo{position:relative;overflow:hidden;background:#d9dadb;flex:1 1 auto;min-height:280px}
+.wc-media--photo picture{position:absolute;inset:0;display:block}
+.wc-media--photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transition:transform 1.4s var(--ease)}
+.wc-media--poster{background:#F5F5F5}
+.wc-media--poster img{object-fit:contain;object-position:50% 50%}
+.work-card:hover .wc-media--poster img{transform:none}
+.work-card:hover .wc-media--photo img{transform:scale(1.035)}
+/* wide panorama (LG U+ Gangnam) — full wall strip kept visible on a matching wall-tone field */
+.wc-media--wide{background:#beb9b0}
+.wc-media--wide img{object-fit:contain;object-position:50% 50%}
+.work-card:hover .wc-media--wide img{transform:none}
+@media (min-width:981px){.work-card--half .wc-media--wide{min-height:clamp(320px,30vw,520px)}}
+.wc-duo{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--black);height:clamp(440px,56vw,900px)}
+.wc-duo figure{position:relative;overflow:hidden;background:#F5F5F5}
+.wc-duo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 50%;transition:transform 1.4s var(--ease)}
+.work-card:hover .wc-duo img{transform:scale(1.03)}
+.work-grid--archive .wc-media--photo{flex:none;height:clamp(250px,29vw,440px);min-height:0}
+.archive-head{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;
+  padding:26px var(--gutter) 14px;border-top:var(--line);
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;line-height:1.4;
+}
+.archive-head span:last-child{text-align:right}
+.work-note{padding:16px var(--gutter) clamp(28px,4vw,56px);border-top:var(--line);font-size:12.5px;line-height:1.65;letter-spacing:.01em;color:var(--gunmetal);word-break:keep-all}
+
+/* typographic architectural placeholders (ready for field photo swap) */
+.ph{position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,2.2vw,36px);overflow:hidden}
+.ph-ko{display:block;font-weight:600;letter-spacing:-.03em;line-height:1.02;word-break:keep-all}
+.ph-en{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;line-height:1.6}
+.ph-idx{font-size:11px;letter-spacing:.14em;font-weight:500}
+
+.ph--hansome{background:linear-gradient(180deg,var(--silver) 0%,#c3c6c9 100%);color:var(--black)}
+.ph--hansome::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(66,71,76,0) 0,rgba(66,71,76,0) calc(8.333% - 1px),rgba(66,71,76,.5) calc(8.333% - 1px),rgba(66,71,76,.5) 8.333%);pointer-events:none}
+.ph--hansome::after{content:"";position:absolute;left:0;right:0;top:55%;height:1px;background:rgba(66,71,76,.5);pointer-events:none}
+.ph--hansome .ph-ko{font-size:clamp(2.1rem,4.2vw,4.6rem);position:relative;z-index:1}
+.ph--hansome .ph-city{display:block;font-size:clamp(1.3rem,2.1vw,2.3rem);font-weight:500;letter-spacing:-.01em;position:relative;z-index:1;margin-top:4px}
+.ph--hansome .ph-foot{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;align-items:flex-end}
+
+.ph--lgu{background:linear-gradient(180deg,#4b5056 0%,var(--gunmetal) 100%);color:var(--white)}
+.ph--lgu::before{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(0deg,rgba(255,255,255,.3) 1px,transparent 1px);background-size:12.5% 50%;background-position:-1px 0;pointer-events:none}
+.ph--lgu .ph-ko{font-size:clamp(2.1rem,4.2vw,4.6rem);position:relative;z-index:1}
+.ph--lgu .ph-city{display:block;font-size:clamp(1.3rem,2.1vw,2.3rem);font-weight:500;position:relative;z-index:1;margin-top:4px}
+.ph--lgu .ph-foot{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;align-items:flex-end}
+
+.ph--nda{background:var(--carbon);color:var(--white);justify-content:space-between}
+.ph--nda::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(255,255,255,.07) 31px 32px);pointer-events:none}
+.ph-nda-mark{position:absolute;right:clamp(12px,1.6vw,26px);top:50%;transform:translateY(-50%);font-size:clamp(4.5rem,10vw,11rem);line-height:1;font-weight:700;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.5);pointer-events:none}
+.ph-redact{display:flex;flex-direction:column;gap:9px;width:58%;margin-top:auto;margin-bottom:auto;position:relative;z-index:1}
+.ph-redact i{display:block;height:9px;background:rgba(255,255,255,.24)}
+.ph-redact i:nth-child(1){width:100%}
+.ph-redact i:nth-child(2){width:72%}
+.ph-redact i:nth-child(3){width:88%}
+.ph-redact i:nth-child(4){width:54%}
+.ph--nda .ph-ko{font-size:clamp(1.2rem,1.9vw,2.1rem);position:relative;z-index:1}
+.ph--nda .ph-foot{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;align-items:flex-end}
+
+.ph--wadiz{background:var(--white);color:var(--black);border-top:none}
+.ph--wadiz::before{content:"";position:absolute;left:0;right:0;top:38%;height:1px;background:var(--black);pointer-events:none}
+.ph--wadiz::after{content:"";position:absolute;left:0;right:0;bottom:26%;height:1px;background:var(--black);pointer-events:none}
+.ph--wadiz .ph-big{position:relative;z-index:1;font-size:clamp(4.4rem,12.2vw,12rem);line-height:.8;font-weight:700;letter-spacing:-.06em;margin-top:auto}
+.ph--wadiz .ph-foot{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;align-items:flex-end;margin-top:clamp(14px,2vw,28px)}
+.ph--wadiz .ph-ko{font-size:clamp(1.25rem,2vw,2.1rem)}
+.ph-left{display:flex;flex-direction:column;gap:4px}
+
+/* ---------- press ---------- */
+.press{background:var(--carbon);color:var(--white)}
+.press .section-head{border-top:var(--line-inv)}
+.press-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:clamp(20px,4vw,72px);padding:clamp(40px,6.2vw,104px) var(--gutter) clamp(30px,4.4vw,64px)}
+.press-intro h2{font-size:clamp(3rem,10.2vw,11rem);line-height:.86;font-weight:600;letter-spacing:-.035em;text-transform:uppercase}
+.press-intro p{font-size:clamp(14px,1.25vw,18px);line-height:1.65;color:#c9cbce;max-width:42ch;justify-self:end;padding-bottom:clamp(4px,1vw,14px);word-break:keep-all}
+.press-main{display:grid;grid-template-columns:1.32fr 1fr;border-top:var(--line-inv)}
+.press-feature{display:flex;flex-direction:column;gap:clamp(18px,2.4vw,38px);padding:clamp(26px,3.6vw,64px) var(--gutter) clamp(30px,4.2vw,72px)}
+.press-kicker{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--titanium);font-weight:500}
+.press-quote{
+  font-family:var(--kr-serif);font-style:normal;font-weight:500;
+  font-size:clamp(1.85rem,3.5vw,4rem);line-height:1.3;letter-spacing:-.02em;max-width:22ch;word-break:keep-all;
+}
+.press-line{font-size:clamp(0.98rem,1.25vw,1.3rem);line-height:1.65;color:#e2e3e5;max-width:46ch;word-break:keep-all}
+.press-link{
+  align-self:flex-start;display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+  font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;
+  border-bottom:1px solid rgba(255,255,255,.75);padding-bottom:6px;margin-top:auto;
+  transition:border-color .3s var(--ease),gap .3s var(--ease);
+}
+.press-link:hover{border-color:#fff;gap:16px}
+.press-media{position:relative;overflow:hidden;background:#000;border-left:var(--line-inv);min-height:420px}
+.press-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+
+.partners{padding:clamp(28px,3.8vw,64px) var(--gutter) clamp(36px,5vw,92px);border-top:var(--line-inv)}
+.partners-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.partners-head span:last-child{color:var(--titanium)}
+.partners-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:var(--line-inv);margin-top:18px}
+
+/* track record (corporate consulting · collection · lectures · programs) */
+.track{border-top:var(--line-inv);padding:clamp(28px,3.8vw,64px) var(--gutter) clamp(40px,5vw,96px)}
+.track-highlight{display:flex;justify-content:space-between;align-items:baseline;gap:10px 24px;flex-wrap:wrap;border-top:var(--line-inv);border-bottom:var(--line-inv);margin-top:18px;padding:14px 0;font-size:13px;letter-spacing:.01em;color:#d5d7d9;line-height:1.55}
+.track-highlight b{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--white);font-weight:600;flex:none}
+.track-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.track-col{padding:22px 22px 6px 0}
+.track-col + .track-col{padding-left:22px;border-left:var(--line-inv)}
+.track-title{font-size:clamp(1.15rem,1.6vw,1.72rem);line-height:1.2;font-weight:600;letter-spacing:-.015em;margin-top:clamp(12px,1.6vw,24px);word-break:keep-all}
+.track-col ul{margin-top:16px;border-top:1px solid rgba(255,255,255,.2)}
+.track-col li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:12.5px;line-height:1.6;color:#c2c4c7;word-break:keep-all}
+.track-col li b{display:block;font-size:12.5px;font-weight:500;color:var(--white);letter-spacing:.01em}
+.track-note{margin-top:clamp(20px,2.4vw,30px);font-size:12.5px;line-height:1.65;letter-spacing:.01em;color:var(--titanium);word-break:keep-all}
+.partner{padding:20px 20px 6px 0}
+.partner + .partner{padding-left:20px;border-left:var(--line-inv)}
+.p-idx{font-size:11px;letter-spacing:.12em;color:var(--titanium)}
+.p-name{font-size:clamp(1.15rem,1.65vw,1.8rem);font-weight:600;letter-spacing:-.015em;line-height:1.25;margin-top:clamp(14px,1.8vw,28px);word-break:keep-all}
+.p-en{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--titanium);margin-top:7px;font-weight:500}
+.p-desc{font-size:12.5px;line-height:1.55;color:#bfc1c4;margin-top:10px;word-break:keep-all}
+
+/* ---------- contact ---------- */
+.contact{background:var(--black);color:var(--white)}
+.contact-band{position:relative;overflow:hidden;height:clamp(200px,30vw,520px);background:#000}
+.contact-band picture{position:absolute;inset:0}
+.contact-band img{width:100%;height:100%;object-fit:cover;object-position:50% 49%}
+.contact-main{
+  display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,5vw,96px);
+  border-top:var(--line-inv);padding:clamp(34px,4.8vw,88px) var(--gutter) clamp(54px,7vw,120px);
+}
+.contact-left .eyebrow{color:var(--titanium)}
+.contact-left h2{margin-top:clamp(14px,2vw,28px);font-size:clamp(3rem,8.8vw,9.6rem);line-height:.86;font-weight:600;letter-spacing:-.035em;text-transform:uppercase}
+.contact-ko{margin-top:clamp(14px,1.8vw,26px);font-size:clamp(1.02rem,1.4vw,1.45rem);line-height:1.55;color:#cfd1d3;word-break:keep-all}
+.contact-phone{
+  display:inline-block;margin-top:clamp(22px,3vw,46px);text-decoration:none;color:var(--white);
+  font-size:clamp(1.9rem,4.3vw,4.7rem);font-weight:500;letter-spacing:-.02em;line-height:1.05;
+  border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:6px;transition:border-color .3s var(--ease);
+}
+.contact-phone:hover{border-color:#fff}
+.contact-email{
+  display:block;width:max-content;max-width:100%;margin-top:clamp(12px,1.5vw,22px);text-decoration:none;color:var(--white);
+  font-size:clamp(1.15rem,2.1vw,2.2rem);font-weight:500;letter-spacing:-.01em;line-height:1.1;
+  border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:5px;transition:border-color .3s var(--ease);word-break:break-all;
+}
+.contact-email:hover{border-color:#fff}
+.contact-list{border-top:var(--line-inv);align-self:start}
+.contact-list > div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:6px 18px;padding:14px 0;border-bottom:var(--line-inv);align-items:baseline}
+.contact-list dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--titanium);font-weight:500}
+.contact-list dd{font-size:14px;line-height:1.65;color:#f1f1f1;word-break:keep-all}
+.contact-list a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:1px}
+.contact-list a:hover{border-color:#fff}
+
+.site-footer{
+  display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap;
+  border-top:var(--line-inv);padding:16px var(--gutter) 24px;
+  font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--titanium);font-weight:500;
+}
+.footer-nav{display:flex;gap:clamp(12px,1.8vw,26px);flex-wrap:wrap}
+.footer-nav a,.to-top{color:#fff;text-decoration:none}
+.footer-nav a:hover,.to-top:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- work modal ---------- */
+dialog.work-modal{
+  position:fixed;inset:0;width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;
+  margin:0;padding:0;border:none;background:transparent;color:var(--black);overflow:hidden;
+}
+dialog.work-modal[open]{display:flex;align-items:center;justify-content:center;padding:clamp(10px,2vw,28px)}
+dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
+.modal-shell{
+  width:min(1160px,96vw);max-height:min(94dvh,1000px);background:var(--white);
+  display:flex;flex-direction:column;overflow:hidden;
+}
+.modal-bar{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:13px 20px;border-bottom:var(--line);
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+  background:var(--white);flex:none;
+}
+.modal-bar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#modal-bar-label{text-transform:none;letter-spacing:.08em}
+.modal-close{
+  border:none;background:none;padding:4px 0;cursor:pointer;letter-spacing:.16em;font-size:11px;
+  font-weight:600;text-transform:uppercase;flex:none;
+}
+.modal-close:hover{text-decoration:underline;text-underline-offset:4px}
+.modal-scroll{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.modal-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--black)}
+.modal-media figure{background:#e9eaeb;overflow:hidden}
+.modal-media figure img{width:100%;height:100%;object-fit:cover;display:block}
+.modal-media figure.modal-fig--full{grid-column:1/-1}
+.modal-media--3 figure:first-child img{aspect-ratio:1536/1024}
+.modal-media--3 figure:not(:first-child) img{aspect-ratio:1/1}
+.modal-media:not(.modal-media--3) figure img{aspect-ratio:4/5}
+.modal-media--3{grid-template-columns:repeat(2,minmax(0,1fr))}
+.modal-media--single{grid-template-columns:1fr}
+.modal-media.modal-media--single figure img{aspect-ratio:16/10;object-fit:cover}
+.modal-media.modal-media--studio{background:#F5F5F5}
+.modal-media.modal-media--studio figure{background:#F5F5F5;display:flex;align-items:center;justify-content:center}
+.modal-media.modal-media--studio:not(.modal-media--3) figure img{aspect-ratio:auto;width:100%;height:auto;object-fit:contain}
+.modal-media.modal-media--poster{background:#F5F5F5;grid-template-columns:1fr}
+.modal-media.modal-media--poster figure{background:#F5F5F5}
+.modal-media.modal-media--poster figure img{object-fit:contain;aspect-ratio:1000/656}
+.modal-media.modal-media--wide{background:#beb9b0}
+.modal-media.modal-media--wide figure{background:#beb9b0}
+.modal-media.modal-media--wide figure img{aspect-ratio:2000/538;object-fit:contain}
+.modal-media--ph{display:block;background:var(--black)}
+.modal-media .modal-ph{height:clamp(300px,44vw,520px);width:100%}
+.modal-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3.6vw,64px);padding:clamp(24px,3.4vw,56px) clamp(20px,3.4vw,56px) clamp(28px,3.6vw,60px)}
+.modal-body h3{font-size:clamp(1.6rem,2.8vw,2.9rem);line-height:1.05;font-weight:600;letter-spacing:-.025em}
+.modal-copy{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.modal-copy p{font-size:14.5px;line-height:1.85;color:#262626;word-break:keep-all}
+.modal-copy p + p{font-size:12.5px;color:#555;letter-spacing:.01em}
+.modal-meta{border-top:var(--line)}
+.modal-meta > div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px;padding:11px 0;border-bottom:var(--line-soft)}
+.modal-meta dt{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#555;font-weight:500}
+.modal-meta dd{font-size:13px;line-height:1.55;word-break:keep-all}
+.modal-nav{display:grid;grid-template-columns:1fr 1fr;border-top:var(--line);flex:none}
+.modal-nav button{
+  border:none;background:var(--white);padding:16px 20px;cursor:pointer;text-align:left;
+  display:flex;flex-direction:column;gap:4px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;
+  transition:background .25s var(--ease),color .25s var(--ease);
+}
+.modal-nav button + button{border-left:var(--line);text-align:right}
+.modal-nav button span{font-size:12px;letter-spacing:.02em;text-transform:none;font-weight:500;opacity:.7}
+.modal-nav button:hover{background:var(--black);color:var(--white)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1180px){
+  .track-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .track-col:nth-child(3){padding-left:0;border-left:none}
+  .track-col:nth-child(3),.track-col:nth-child(4){border-top:var(--line-inv);margin-top:20px}
+  .partners-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partner:nth-child(odd){padding-left:0;border-left:none}
+  .partner:nth-child(even){padding-left:20px;border-left:var(--line-inv)}
+  .partner:nth-child(n+3){border-top:var(--line-inv);margin-top:18px;padding-top:20px}
+}
+@media (max-width:980px){
+  .about-lede{grid-template-columns:1fr;gap:clamp(22px,4vw,40px)}
+  .about-word{font-size:clamp(4rem,16vw,10rem)}
+  .about-word span{display:inline}
+  .about-word span+span::before{content:""}
+  .process-head{grid-template-columns:1fr;align-items:start;gap:16px}
+  .process-ko{justify-self:start;max-width:46ch}
+  .process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .process-step{min-height:0}
+  .process-step:nth-child(odd){border-left:none}
+  .process-step:nth-child(n+3){border-top:var(--line-soft)}
+  .svc{grid-template-columns:1fr;min-height:0}
+  .svc-media{order:-1;min-height:0;height:clamp(300px,56vw,560px)}
+  .svc-body{padding:clamp(24px,4.4vw,48px) var(--gutter) clamp(28px,4vw,52px)}
+  .wf-media{grid-template-columns:1fr}
+  .wf-media figure{height:auto;aspect-ratio:4/5}
+  .wf-media figure:last-child{aspect-ratio:1086/1415}
+  .wf-media img{object-position:50% 28%}
+  .work-meta,.work-card .work-meta{padding:14px var(--gutter)}
+  .work-card--full,.work-card--half,.work-card--third,.work-card--wide,.work-card--c4,.work-card--c5,.work-card--c6,.work-card--c7{grid-column:span 12}
+  .work-card--half .ph,.work-card--third .ph,.work-card--wide .ph{height:clamp(300px,52vw,520px)}
+  .wc-media--photo{flex:none;min-height:0;aspect-ratio:16/9}
+  .work-grid--archive .wc-media--photo{height:auto;aspect-ratio:16/10}
+  .wc-duo{grid-template-columns:1fr;height:auto}
+  .wc-duo figure{aspect-ratio:4/5}
+  .press-main{grid-template-columns:1fr}
+  .press-media{border-left:none;border-top:var(--line-inv);min-height:0;height:clamp(300px,70vw,520px)}
+  .contact-main{grid-template-columns:1fr;gap:clamp(30px,5vw,56px)}
+  .modal-body{grid-template-columns:1fr;gap:24px}
+}
+@media (max-width:760px){
+  :root{--header-h:54px}
+  .brand img{height:14px}
+  .site-nav{gap:clamp(7px,2vw,14px)}
+  .site-nav a{font-size:9px;letter-spacing:.06em;padding:6px 0}
+  .site-header{gap:6px}
+  .header-right{gap:6px}
+  .site-nav{gap:4px}
+  .site-nav a{font-size:8px;letter-spacing:.05em}
+  .lang-switch{gap:3px;padding-left:0;border-left:none;font-size:8px;letter-spacing:.05em}
+  .lang-switch a,.lang-switch .lang-current{padding:6px 0}
+  .hero{min-height:560px}
+  .hero-top{font-size:9.5px;letter-spacing:.09em;flex-wrap:wrap;gap:4px 14px}
+  .hero-ko{font-size:clamp(1rem,4.6vw,1.5rem)}
+  .hero-mark{font-size:clamp(1.45rem,7.4vw,2.3rem)}
+  .hero-sub{font-size:12.5px}
+  .hero-bottom{flex-direction:column;align-items:flex-start;gap:16px}
+  .hero-side{align-items:flex-start;text-align:left}
+  .section-head{font-size:10px;letter-spacing:.13em;padding:11px var(--gutter)}
+  .section-head span:last-child{max-width:58%;}
+  .svc-intro,.work-intro,.press-intro{grid-template-columns:1fr;align-items:start;gap:16px;padding:clamp(30px,7vw,52px) var(--gutter) clamp(22px,5vw,36px)}
+  .svc-intro h2,.work-intro h2,.press-intro h2{font-size:clamp(2.5rem,13.5vw,5rem)}
+  .svc-intro p,.work-intro p,.press-intro p{justify-self:start;max-width:46ch}
+  .about-ko{font-size:clamp(1.35rem,6vw,2rem)}
+  .about-en{font-size:clamp(1.25rem,5.2vw,1.7rem)}
+  .stats{grid-template-columns:1fr;border-top:var(--line)}
+  .stats > div{display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:var(--line-soft)}
+  .stats > div + div{padding-left:0;border-left:none}
+  .stats b{font-size:2rem;flex:none;min-width:74px}
+  .stats span{margin-top:0}
+  .process-grid{grid-template-columns:1fr}
+  .process-step{border-left:none;border-top:var(--line-soft);padding:20px var(--gutter) 24px}
+  .process-step:first-child{border-top:none}
+  .process-step + .process-step{border-top:var(--line-soft)}
+  .ps-ko{padding-top:22px}
+  .ps-desc{max-width:40ch}
+  .svc-title{font-size:clamp(1.9rem,8vw,3rem)}
+  .svc-title br{display:none}
+  .svc-list li{grid-template-columns:1fr;gap:2px}
+  .wf-media figure{aspect-ratio:4/5}
+  .wf-media figure:last-child{aspect-ratio:1086/1415}
+  .w-title{font-size:1.15rem;flex:1 1 100%;order:2}
+  .w-info{order:3;flex:1 1 100%}
+  .w-view{order:1;margin-left:auto}
+  .w-idx{order:0}
+  .track-grid{grid-template-columns:1fr}
+  .track-col{padding:18px 0 4px}
+  .track-col + .track-col{padding-left:0;border-left:none;border-top:var(--line-inv);margin-top:16px}
+  .track-col:nth-child(4){margin-top:16px}
+  .partners-grid{grid-template-columns:1fr 1fr}
+  .partner{padding:16px 14px 4px 0}
+  .partner + .partner{padding-left:0;border-left:none}
+  .partner:nth-child(even){padding-left:14px;border-left:var(--line-inv)}
+  .partner:nth-child(n+3){border-top:var(--line-inv);margin-top:14px;padding-top:16px}
+  .press-quote{font-size:clamp(1.55rem,7vw,2.4rem)}
+  .contact-left h2{font-size:clamp(2.6rem,13vw,5rem)}
+  .contact-list > div{grid-template-columns:82px minmax(0,1fr)}
+  .site-footer{flex-direction:column;align-items:flex-start;gap:12px}
+  .modal-bar{padding:10px 14px;font-size:9.5px}
+  .modal-close{font-size:9.5px}
+  .modal-media{grid-template-columns:1fr}
+  .modal-media figure.modal-fig--full{grid-column:auto}
+  .modal-media:not(.modal-media--3) figure img{aspect-ratio:4/5}
+  .modal-media.modal-media--single figure img{aspect-ratio:16/10}
+  .modal-media.modal-media--wide figure img{aspect-ratio:2000/538}
+  .wc-media--photo.wc-media--wide{aspect-ratio:2000/538}
+  .modal-media--3 figure:first-child img{aspect-ratio:4/3}
+  .modal-media--3 figure:not(:first-child) img{aspect-ratio:1/1}
+  .modal-meta > div{grid-template-columns:82px minmax(0,1fr)}
+}
+@media (max-width:370px){
+  .site-header,.header-right{gap:4px}
+  .site-nav{gap:3px}
+  .site-nav a,.lang-switch{font-size:8px;letter-spacing:.01em}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#about">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="STILMARK — back to top">
+    <img src="../assets/wordmark-black.png" alt="STILMARK" width="1480" height="180">
+  </a>
+  <div class="header-right">
+    <nav class="site-nav" aria-label="Main menu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#press">Press</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Language">
+      <a href="/" hreflang="ko" lang="ko">KR</a>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <span class="lang-current" aria-current="true">EN</span>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-label="STILMARK — Art leaves a mark">
+  <figure class="hero-media" aria-hidden="true">
+    <picture>
+      <source type="image/webp" srcset="../assets/hero-steel.webp">
+      <img src="../assets/hero-steel.jpg" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+    </picture>
+  </figure>
+  <div class="hero-inner">
+    <div class="hero-top">
+      <span>STILMARK — B2B ART IP SOLUTION</span>
+      <span>PANGYO · SEOUL · EST. 2025</span>
+    </div>
+    <div class="hero-word-block">
+      <h1 class="hero-wordmark" aria-label="STILMARK"><img src="../assets/hero-wordmark.svg" alt="STILMARK" width="1367" height="151" decoding="async"></h1>
+      <p class="hero-ko reveal" data-delay="1">We plan corporate spaces, content, and VIP gifts through art IP.</p>
+    </div>
+    <div class="hero-bottom">
+      <div class="hero-copy reveal" data-delay="1">
+        <p class="hero-mark">ART LEAVES A MARK.</p>
+        <p class="hero-sub">Curating contemporary art for corporate and public spaces.</p>
+      </div>
+      <div class="hero-side reveal" data-delay="2">
+        <a class="hero-scroll" href="#about">Scroll <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="section-head"><span>01 / About</span><span>STILMARK — B2B ART IP SOLUTION</span></div>
+
+  <div class="about-lede">
+    <h2 class="about-word reveal" id="about-title" aria-label="STILMARK"><span>STIL</span><span>MARK</span></h2>
+    <div class="about-copy">
+      <p class="eyebrow reveal">About / Statement</p>
+      <p class="about-ko reveal" data-delay="1">We connect the work of established and blue-chip artists to the assets of companies and spaces.</p>
+      <p class="about-en reveal" data-delay="2">A B2B art IP solution company bringing contemporary art into the spaces where business happens.</p>
+      <p class="about-body reveal" data-delay="3">STILMARK is the B2B art IP solution founded by Baek Sunkyung, whose career spans more than 25 years of contemporary art exhibition planning and collection advisory. With an artist roster vetted through university faculty appointments and museum exhibitions, and a track record across corporate and financial clients, one team carries each project through: exhibitions for corporate headquarters, lounges, duty-free stores and hotels, VIP art gifts, and advisory on original artworks.</p>
+      <dl class="stats reveal" data-delay="3">
+        <div><dt><b>25+</b></dt><dd><span>Years of contemporary art exhibition planning &amp; art advisory</span></dd></div>
+        <div><dt><b class="stats-phrase">B2B · VIP</b></dt><dd><span>Exhibitions for corporate &amp; public spaces · VIP art programs</span></dd></div>
+        <div><dt><b>2025</b></dt><dd><span>STILMARK founded · PANGYO, SEOUL</span></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="process" aria-labelledby="process-title">
+    <div class="process-head">
+      <div>
+        <p class="eyebrow reveal">Process / How We Work</p>
+        <h3 class="process-title reveal" data-delay="1" id="process-title">HOW WE<br>WORK</h3>
+      </div>
+      <p class="process-ko reveal" data-delay="2"><b>Consultation → Proposal → Installation → Opening</b>Four stages, with one team carrying the project from first inquiry to opening.</p>
+    </div>
+    <ol class="process-grid">
+      <li class="process-step reveal">
+        <div class="ps-top"><span class="ps-idx">01</span><span class="ps-en">Consultation</span></div>
+        <h4 class="ps-ko">Consultation</h4>
+        <p class="ps-desc">We listen to the purpose of the space, the budget and the direction you have in mind, and frame the project.</p>
+      </li>
+      <li class="process-step reveal" data-delay="1">
+        <div class="ps-top"><span class="ps-idx">02</span><span class="ps-en">Proposal</span></div>
+        <h4 class="ps-ko">Proposal</h4>
+        <p class="ps-desc">From our vetted artist roster, we propose works and an exhibition plan suited to the space.</p>
+      </li>
+      <li class="process-step reveal" data-delay="2">
+        <div class="ps-top"><span class="ps-idx">03</span><span class="ps-en">Installation</span></div>
+        <h4 class="ps-ko">Installation</h4>
+        <p class="ps-desc">We handle artwork sourcing and delivery, and oversee styling and installation on site.</p>
+      </li>
+      <li class="process-step reveal" data-delay="3">
+        <div class="ps-top"><span class="ps-idx">04</span><span class="ps-en">Opening</span></div>
+        <h4 class="ps-ko">Opening</h4>
+        <p class="ps-desc">We see the opening, VIP reception and program operations through to the end.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services" aria-labelledby="services-title">
+  <div class="section-head"><span>02 / Services</span><span>Three Disciplines · One Studio</span></div>
+  <div class="svc-intro">
+    <h2 id="services-title" class="reveal">WHAT WE<br>DO.</h2>
+    <p class="reveal" data-delay="1">One team carries exhibitions, VIP art gifts and artwork advisory from start to finish, matched to the purpose of each company and space.</p>
+  </div>
+
+  <article class="svc svc--01" aria-labelledby="svc1-title">
+    <div class="svc-body">
+      <div class="svc-top"><span class="svc-idx">01</span><span class="svc-tag">Service 01 / 03</span></div>
+      <div class="svc-main">
+        <h3 class="svc-title reveal" id="svc1-title">SPACE &amp; <br>EXHIBITION</h3>
+        <p class="svc-ko reveal" data-delay="1">Exhibition planning and space curation for corporate headquarters, lounges, duty-free stores and hotels</p>
+      </div>
+      <ul class="svc-list reveal" data-delay="2">
+        <li><b>Exhibition Planning</b><span>Planning and operation of exhibitions for corporate and public spaces</span></li>
+        <li><b>Space Curation</b><span>Curation of lobbies, lounges and underused spaces</span></li>
+        <li><b>Retail &amp; Hospitality</b><span>Styling for duty-free, hotel and retail environments</span></li>
+      </ul>
+      <div class="svc-foot reveal" data-delay="2">
+        <p class="svc-note">Selected — The Handsome House Jeju × Lanvin Golf launch · Jang Junseok solo exhibition · LG U+ Gangnam artwork sourcing · Lotte Department Store</p>
+        <a class="svc-link" href="#contact">Enquire <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <figure class="svc-media">
+      <picture>
+        <source type="image/webp" srcset="../assets/archive-fantasiless.webp">
+        <img src="../assets/archive-fantasiless.jpg" alt="Exhibition view — The Handsome House Jeju, Lanvin Golf launch × Jang Junseok solo exhibition, Fantasiless" width="1000" height="524" loading="lazy" decoding="async">
+      </picture>
+    </figure>
+  </article>
+
+  <article class="svc svc--02 svc--dark" aria-labelledby="svc2-title">
+    <figure class="svc-media">
+      <picture>
+        <source type="image/webp" srcset="../assets/vip-gift-moonjar.webp">
+        <img src="../assets/vip-gift-moonjar.jpg" alt="Mother-of-pearl moon jar object in a black satin-lined box — VIP art gift packaging" width="1200" height="1500" loading="lazy" decoding="async">
+      </picture>
+    </figure>
+    <div class="svc-body">
+      <div class="svc-top"><span class="svc-idx">02</span><span class="svc-tag">Service 02 / 03</span></div>
+      <div class="svc-main">
+        <h3 class="svc-title reveal" id="svc2-title">VIP ART <br>GIFT &amp; IP</h3>
+        <p class="svc-ko reveal" data-delay="1">Bespoke art gifts for VIP retention, limited editions and brand IP collaborations</p>
+      </div>
+      <ul class="svc-list reveal" data-delay="2">
+        <li><b>Limited Edition</b><span>Design and production of limited editions</span></li>
+        <li><b>Artist IP Licensing</b><span>Artist IP licensing and brand collaborations</span></li>
+        <li><b>VIP Retention</b><span>Art gifts for executive and client retention</span></li>
+        <li><b>Private Commission</b><span>Private VIP art gifts and packaging</span></li>
+      </ul>
+      <div class="svc-foot reveal" data-delay="2">
+        <p class="svc-note">Proven — Private Commission · Limited Edition · Brand IP</p>
+        <a class="svc-link" href="#contact">Enquire <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article class="svc svc--03" aria-labelledby="svc3-title">
+    <div class="svc-body">
+      <div class="svc-top"><span class="svc-idx">03</span><span class="svc-tag">Service 03 / 03</span></div>
+      <div class="svc-main">
+        <h3 class="svc-title reveal" id="svc3-title">ART <br>COLLECTION &amp; <br>CURATION</h3>
+        <p class="svc-ko reveal" data-delay="1">Advisory on original works by established and blue-chip artists, collection building and private art salons</p>
+      </div>
+      <ul class="svc-list reveal" data-delay="2">
+        <li><b>Blue-chip Artworks</b><span>Advisory on original works by established and blue-chip artists</span></li>
+        <li><b>Collection Building</b><span>Collection building and artwork acquisition advisory</span></li>
+        <li><b>Corporate Collection</b><span>Corporate collection management, resale and acquisition</span></li>
+        <li><b>Private Art Salon</b><span>Private salons, artist conversations and docent programs</span></li>
+      </ul>
+      <div class="svc-foot reveal" data-delay="2">
+        <p class="svc-note">Recent — 《UNDEFINED》 VIP reception · Artist Conversation moderation</p>
+        <a class="svc-link" href="#contact">Enquire <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <figure class="svc-media">
+      <picture>
+        <source type="image/webp" srcset="../assets/svc-03-artist-talk.webp">
+        <img src="../assets/svc-03-artist-talk.jpg" alt="2026 Artist Conversation — a private art salon" width="942" height="718" loading="lazy" decoding="async">
+      </picture>
+    </figure>
+  </article>
+</section>
+
+<!-- ================= WORK ================= -->
+<section class="work" id="work" aria-labelledby="work-title">
+  <div class="section-head"><span>03 / Selected Work</span><span>01 — 06 · Click to view</span></div>
+  <div class="work-intro">
+    <h2 id="work-title" class="reveal">SELECTED<br>WORK</h2>
+    <p class="reveal" data-delay="1">From exhibitions and brand editions to corporate spaces, VIP programs and crowdfunding — a selection of real projects from 25 years of work.</p>
+  </div>
+
+  <!-- 01 UNDEFINED (featured) -->
+  <article class="work-feature work-tile" data-work="undefined" tabindex="0" role="button" aria-label="UNDEFINED — View details">
+    <div class="wf-media">
+      <figure>
+        <picture>
+          <source type="image/webp" srcset="../assets/work-undefined-talk-01.webp">
+          <img src="../assets/work-undefined-talk-01.jpg" alt="Artist Conversation at 《UNDEFINED》 — an artist in a black suit explaining works on screen to the audience" width="1200" height="1500" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure>
+        <picture>
+          <source type="image/webp" srcset="../assets/work-undefined-stand.webp">
+          <img src="../assets/work-undefined-stand.jpg" alt="STILMARK ART LEAVES A MARK exhibition stand sign" width="1086" height="1415" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </div>
+    <div class="work-meta">
+      <span class="w-idx">01</span>
+      <h3 class="w-title">UNDEFINED</h3>
+      <span class="w-info"><span>Gallery Haughton</span><span>Exhibition / Reception</span><span>2026</span></span>
+      <span class="w-view">View <i aria-hidden="true">↗</i></span>
+    </div>
+  </article>
+
+  <div class="work-grid">
+    <!-- 02 The Handsome House Jeju -->
+    <article class="work-card work-card--half work-tile" data-work="hansome" tabindex="0" role="button" aria-label="The Handsome House Jeju — Lanvin Golf Launch × Jang Junseok Solo Exhibition, Fantasiless · View details">
+      <div class="wc-media wc-media--photo">
+        <picture>
+          <source type="image/webp" srcset="../assets/archive-fantasiless.webp">
+          <img src="../assets/archive-fantasiless.jpg" alt="The Handsome House Jeju — Lanvin Golf launch × Jang Junseok solo exhibition, Fantasiless" width="1000" height="524" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">02</span>
+        <h3 class="w-title">The Handsome House Jeju — Lanvin Golf Launch × Jang Junseok Solo Exhibition, Fantasiless</h3>
+        <span class="w-info"><span>Corporate Space</span><span>Exhibition / Curation</span><span>2023</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+
+    <!-- 03 LG U+ Gangnam -->
+    <article class="work-card work-card--half work-tile" data-work="lgu" tabindex="0" role="button" aria-label="LG U+ Gangnam · View details">
+      <div class="wc-media wc-media--photo wc-media--wide">
+        <picture>
+          <source type="image/webp" srcset="../assets/archive-lgu-gangnam.webp">
+          <img src="../assets/archive-lgu-gangnam.jpg" alt="LG U+ Gangnam 'Everyday Gap' exhibition — a white wall with three works: a red striped piece, a burgundy-and-red piece and a white monochrome piece" width="2000" height="538" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">03</span>
+        <h3 class="w-title">LG U+ Gangnam</h3>
+        <span class="w-info"><span>Corporate Space</span><span>Artwork Sourcing</span><span>Archive</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+
+    <!-- 04 Major Korean financial institution (NDA) -->
+    <article class="work-card work-card--third work-tile" data-work="nda" tabindex="0" role="button" aria-label="Major Korean Financial Institution (NDA — Confidential) · View details">
+      <div class="wc-media ph ph--nda" aria-hidden="true">
+        <span class="ph-nda-mark">NDA</span>
+        <div class="ph-foot"><span class="ph-idx">04 / Confidential</span></div>
+        <div class="ph-redact"><i></i><i></i><i></i><i></i></div>
+        <div class="ph-foot">
+          <div class="ph-left">
+            <span class="ph-ko">Major Korean Financial Institution</span>
+            <span class="ph-en">Confidential Partner — VIP Program</span>
+          </div>
+        </div>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">04</span>
+        <h3 class="w-title">Major Korean Financial Institution (NDA — Confidential)</h3>
+        <span class="w-info"><span>Private Finance</span><span>VIP Program</span><span>Confidential</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+
+    <!-- 05 WADIZ -->
+    <article class="work-card work-card--wide work-tile" data-work="wadiz" tabindex="0" role="button" aria-label="WADIZ · View details">
+      <div class="wc-media ph ph--wadiz" aria-hidden="true">
+        <div class="ph-foot"><span class="ph-idx">05 / Funding</span><span class="ph-en">Wadiz — Art Living Edition</span></div>
+        <div class="ph-big">313%</div>
+        <div class="ph-foot">
+          <div class="ph-left">
+            <span class="ph-ko">WADIZ</span>
+            <span class="ph-en">Art Living Funding · 2025</span>
+          </div>
+          <span class="ph-en">Achieved 313% of goal</span>
+        </div>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">05</span>
+        <h3 class="w-title">WADIZ</h3>
+        <span class="w-info"><span>Art Living Edition</span><span>Funding 313%</span><span>2025</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+
+    <!-- 06 VIP Bespoke Art Gift & Packaging -->
+    <article class="work-card work-card--full work-tile" data-work="vipgift" tabindex="0" role="button" aria-label="VIP Bespoke Art Gift &amp; Packaging — Private Edition · View details">
+      <div class="wc-duo">
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="../assets/vip-gift-moonjar.webp">
+            <img src="../assets/vip-gift-moonjar.jpg" alt="Mother-of-pearl moon jar object in a black satin-lined box — private VIP art gift" width="850" height="955" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="../assets/vip-gift-bojagi.webp">
+            <img src="../assets/vip-gift-bojagi.jpg" alt="VIP gift packaging finished with a gold silk bojagi and a jade butterfly norigae" width="878" height="1074" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">06</span>
+        <h3 class="w-title">VIP BESPOKE ART GIFT &amp; PACKAGING</h3>
+        <span class="w-info"><span>VIP Art Gift Edition</span><span>Private Commission</span><span>Confidential</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+  </div>
+
+  <div class="archive-head"><span>Archive — Earlier Exhibitions &amp; Corporate Projects</span><span>07 — 10 · Click to view</span></div>
+  <div class="work-grid work-grid--archive">
+    <!-- 07 Interallia Gallery -->
+    <article class="work-card work-card--c5 work-tile" data-work="interallia" tabindex="0" role="button" aria-label="Interallia Gallery curation · View details">
+      <div class="wc-media wc-media--photo">
+        <picture>
+          <source type="image/webp" srcset="../assets/archive-interallia.webp">
+          <img src="../assets/archive-interallia.jpg" alt="2013 Interallia Gallery exhibition view" width="1000" height="878" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">07</span>
+        <h3 class="w-title">Interallia Gallery</h3>
+        <span class="w-info"><span>Gallery</span><span>Exhibition / Curation</span><span>2013</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+
+    <!-- 08 Lotte Department Store Konkuk Star City -->
+    <article class="work-card work-card--c7 work-tile" data-work="lotte" tabindex="0" role="button" aria-label="Lotte Department Store Konkuk Star City edition exhibition · View details">
+      <div class="wc-media wc-media--photo">
+        <picture>
+          <source type="image/webp" srcset="../assets/archive-lotte-edition.webp">
+          <img src="../assets/archive-lotte-edition.jpg" alt="2022 Lotte Department Store Konkuk Star City lounge — edition exhibition view" width="1000" height="474" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">08</span>
+        <h3 class="w-title">Lotte Department Store — Konkuk Star City</h3>
+        <span class="w-info"><span>Department Store</span><span>Edition Exhibition</span><span>2022</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+
+    <!-- 09 Hyundai Department Store Trade Center, Topaz Hall -->
+    <article class="work-card work-card--c6 work-tile" data-work="wolfkahn" tabindex="0" role="button" aria-label="Hyundai Department Store Trade Center, Topaz Hall — Wolf Kahn · View details">
+      <div class="wc-media wc-media--photo wc-media--poster">
+        <picture>
+          <source type="image/webp" srcset="../assets/archive-wolf-kahn.webp">
+          <img src="../assets/archive-wolf-kahn.jpg" alt="Hyundai Department Store Trade Center 8th anniversary, Topaz Hall 8F — Wolf Kahn exhibition poster" width="1000" height="656" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">09</span>
+        <h3 class="w-title">Hyundai Department Store Trade Center — Wolf Kahn</h3>
+        <span class="w-info"><span>Department Store</span><span>Exhibition · Topaz Hall 8F</span><span>2008</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+
+    <!-- 10 Artist management -->
+    <article class="work-card work-card--c6 work-tile" data-work="choi" tabindex="0" role="button" aria-label="Artist Management — Overseas Art Fairs &amp; Exhibitions · View details">
+      <div class="wc-media wc-media--photo">
+        <picture>
+          <source type="image/webp" srcset="../assets/archive-artist-managing.webp">
+          <img src="../assets/archive-artist-managing.jpg" alt="Large lotus installation — overseas art fair and exhibition" width="1000" height="642" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="work-meta">
+        <span class="w-idx">10</span>
+        <h3 class="w-title">Artist Management — Overseas Art Fairs &amp; Exhibitions</h3>
+        <span class="w-info"><span>Artist Management</span><span>Overseas Art Fairs · Exhibitions</span></span>
+        <span class="w-view">View <i aria-hidden="true">↗</i></span>
+      </div>
+    </article>
+  </div>
+  <p class="work-note">Includes key projects delivered by the founder and the operating company DOVO.</p>
+</section>
+
+<!-- ================= PRESS ================= -->
+<section class="press dark" id="press" aria-labelledby="press-title">
+  <div class="section-head"><span>04 / Press &amp; Recognition</span><span>Media · Partners</span></div>
+  <div class="press-intro">
+    <h2 id="press-title" class="reveal">IN THE<br>PRESS.</h2>
+    <p class="reveal" data-delay="1">Corporate and brand references, alongside press coverage.</p>
+  </div>
+
+  <div class="press-main">
+    <article class="press-feature">
+      <div class="press-kicker"><span>Featured — Press</span><span>2025.09.12 · Ilgan Sports</span></div>
+      <blockquote class="press-quote reveal">“Veteran art dealer and former curator Baek Sunkyung, founder of DOVO”</blockquote>
+      <p class="press-line reveal" data-delay="1">Participation in the 2025 Magok Living Design Fair (COEX Magok) — as covered by Ilgan Sports.</p>
+      <a class="press-link reveal" data-delay="2" href="https://isplus.com/article/view/isp202509110162" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">↗</span></a>
+    </article>
+    <figure class="press-media">
+      <picture>
+        <source type="image/webp" srcset="../assets/press-emblem.webp">
+        <img src="../assets/press-emblem.jpg" alt="STILMARK circular emblem" width="1254" height="1254" loading="lazy" decoding="async">
+      </picture>
+    </figure>
+  </div>
+
+  <div class="partners">
+    <div class="partners-head"><span>Partners &amp; Brands</span><span>Companies and brands we have worked with</span></div>
+    <ol class="partners-grid">
+      <li class="partner"><span class="p-idx">01</span><p class="p-name">The Handsome House</p><p class="p-en">Jeju</p><p class="p-desc">Jeju store — Lanvin Golf launch × Jang Junseok solo exhibition, Fantasiless</p></li>
+      <li class="partner"><span class="p-idx">02</span><p class="p-name">LG U+</p><p class="p-en">Gangnam</p><p class="p-desc">Gangnam — 'Everyday Gap' exhibition · artwork sourcing</p></li>
+      <li class="partner"><span class="p-idx">03</span><p class="p-name">Gallery Haughton</p><p class="p-en">UNDEFINED</p><p class="p-desc">《UNDEFINED》 VIP reception · Artist Conversation</p></li>
+      <li class="partner"><span class="p-idx">04</span><p class="p-name">Confidential Finance Partner</p><p class="p-en">NDA</p><p class="p-desc">Private VIP program for a major Korean financial institution</p></li>
+    </ol>
+  </div>
+
+  <div class="track">
+    <div class="partners-head"><span>Track Record — Corporate &amp; Collections</span><span>Corporate art consulting · Collections · Lectures</span></div>
+    <div class="track-highlight"><b>Highlight</b><span>The Handsome House Jeju, Lanvin Golf launch × Jang Junseok solo exhibition, Fantasiless — more than 100 social media responses</span></div>
+    <div class="track-grid">
+      <div class="track-col">
+        <span class="p-idx">01</span>
+        <h3 class="track-title">Corporate Art Consulting</h3>
+        <ul>
+          <li><b>Company H Headquarters</b>Meeting-room objects · collaboration with photographer Koo Sungsoo</li>
+          <li><b>Company C Headquarters</b>Lobby media artist project</li>
+          <li><b>Company D Public Art Team</b>Public art case study and proposal</li>
+        </ul>
+      </div>
+      <div class="track-col">
+        <span class="p-idx">02</span>
+        <h3 class="track-title">Corporate Collection Management</h3>
+        <ul>
+          <li><b>Artwork Handling · Storage</b>Receipt, release and storage of artworks in Korea and abroad</li>
+          <li><b>Resale · Acquisition</b>Resale and purchase processes for corporate collections</li>
+          <li><b>International Network</b>Hosting for overseas gallery directors and curators</li>
+          <li><b>Institutional Partnerships</b>Networking with national and public museums, performance venues and cultural institutions</li>
+        </ul>
+      </div>
+      <div class="track-col">
+        <span class="p-idx">03</span>
+        <h3 class="track-title">Lectures &amp; Academy</h3>
+        <ul>
+          <li><b>Banking · Finance</b>Hana Bank · Prudential VIP breakfasts · art lectures for private banking centers</li>
+          <li><b>Department Store VIP</b>Introductory art collecting lectures for Hyundai, Shinsegae and Lotte department store VIPs</li>
+          <li><b>Artist Talks</b>Lotte Department Store VIP lounge · Interallia Gallery</li>
+          <li><b>Art &amp; Humanities</b>Samsung Medical Center · physicians' groups · lawyers' breakfast meetings</li>
+        </ul>
+      </div>
+      <div class="track-col">
+        <span class="p-idx">04</span>
+        <h3 class="track-title">Arts &amp; Culture Programs</h3>
+        <ul>
+          <li><b>Academy</b>Planning and operation of public and VIP academies</li>
+          <li><b>Art-Tech Lectures</b>Art-tech lectures for bank-linked VIP clients</li>
+          <li><b>Art News · Trend Reports</b>Art news and trend reports published for clients</li>
+          <li><b>Crossover</b>Collaborations with music, dance and performance groups · metaverse and NFT production partnerships</li>
+        </ul>
+      </div>
+    </div>
+    <p class="track-note">Includes key projects delivered by the founder and the operating company DOVO.</p>
+  </div>
+</section>
+
+<!-- ================= CONTACT / FOOTER ================= -->
+<section class="contact dark" id="contact" aria-labelledby="contact-title">
+  <figure class="contact-band" aria-hidden="true">
+    <picture>
+      <source type="image/webp" srcset="../assets/wordmark-white-band.webp">
+      <img src="../assets/wordmark-white-band.jpg" alt="" width="1152" height="2048" loading="lazy" decoding="async">
+    </picture>
+  </figure>
+
+  <div class="contact-main">
+    <div class="contact-left">
+      <p class="eyebrow">05 / Contact</p>
+      <h2 id="contact-title" class="reveal">LET'S<br>TALK.</h2>
+      <p class="contact-ko reveal" data-delay="1">Let's design corporate, space and VIP projects together.</p>
+      <a class="contact-phone reveal" data-delay="2" href="tel:+821048617511">010-4861-7511</a>
+      <a class="contact-email reveal" data-delay="3" href="mailto:dovo@dovo.kr">dovo@dovo.kr</a>
+    </div>
+    <dl class="contact-list reveal" data-delay="1">
+      <div><dt>Email</dt><dd><a href="mailto:dovo@dovo.kr">dovo@dovo.kr</a></dd></div>
+      <div><dt>Brand</dt><dd>STILMARK · Baek Sunkyung, Founder</dd></div>
+      <div><dt>Business</dt><dd>DOVO · Business Registration No. 833-34-01573</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+821048617511">010-4861-7511</a></dd></div>
+      <div><dt>Website</dt><dd><a href="https://stilmark.kr">stilmark.kr</a></dd></div>
+      <div><dt>Address</dt><dd>2F, Widen Tower, 56 Geumto-ro 80beon-gil, Sujeong-gu, Seongnam-si, Gyeonggi-do (Pangyo 2nd Techno Valley)</dd></div>
+    </dl>
+  </div>
+
+  <footer class="site-footer">
+    <span>© 2026 STILMARK. All rights reserved.</span>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#press">Press</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="to-top" href="#top">Back to top ↑</a>
+  </footer>
+</section>
+
+</main>
+
+<!-- ================= WORK DETAIL MODAL ================= -->
+<dialog class="work-modal" id="work-modal" aria-labelledby="modal-title">
+  <div class="modal-shell">
+    <div class="modal-bar">
+      <span id="modal-bar-label"></span>
+      <button class="modal-close" id="modal-close" type="button">Close ✕</button>
+    </div>
+    <div class="modal-scroll" id="modal-scroll">
+      <div class="modal-media" id="modal-media"></div>
+      <div class="modal-body">
+        <div>
+          <h3 id="modal-title"></h3>
+          <div class="modal-copy" id="modal-copy"></div>
+        </div>
+        <dl class="modal-meta" id="modal-meta"></dl>
+      </div>
+    </div>
+    <div class="modal-nav">
+      <button type="button" id="modal-prev">← Prev <span></span></button>
+      <button type="button" id="modal-next"><span></span> Next →</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  document.documentElement.classList.remove('no-js');
+  document.documentElement.classList.add('js');
+
+  /* ---------- Work data ---------- */
+  var WORKS = [
+    {
+      id:'undefined', num:'01', title:'UNDEFINED',
+      meta:[['Client','Gallery Haughton'],['Scope','Exhibition / Reception'],['Year','2026'],['Artists','Kim Yunseob · Jung Hanuk'],['Moderator','Baek Sunkyung — Art Advisor & Moderator'],['Program','Artist Conversation · VIP Private Reception · Shinsegae Curator Docent Program']],
+      copy:['We moderated the Artist Conversation at the VIP reception for 《UNDEFINED》 at Gallery Haughton. The session highlighted the practices of Kim Yunseob and Jung Hanuk and was presented with the Shinsegae Curator Docent Program: an introduction to the works, a curator dialogue and an open Q&A.','2026. 12. 18. FRI 6:30 PM · Gallery Haughton · By Invitation Only · Edition No. 01'],
+      images:[['../assets/work-undefined-talk-01.webp','../assets/work-undefined-talk-01.jpg','《UNDEFINED》 Artist Conversation — an artist in a black suit presenting works on screen to an audience'],['../assets/work-undefined-talk-02.webp','../assets/work-undefined-talk-02.jpg','《UNDEFINED》 Artist Conversation — an artist in a hat speaking in front of a screen'],['../assets/work-undefined-poster.webp','../assets/work-undefined-poster.jpg','《UNDEFINED》 exhibition poster — Kim Yunseob and Jung Hanuk in conversation, moderated by Baek Sunkyung'],['../assets/work-undefined-stand.webp','../assets/work-undefined-stand.jpg','STILMARK ART LEAVES A MARK exhibition stand sign']]
+    },
+    {
+      id:'hansome', num:'02', title:'The Handsome House Jeju — Lanvin Golf Launch × Jang Junseok Solo Exhibition, Fantasiless',
+      meta:[['Client','The Handsome House — Jeju'],['Scope','Corporate Space · Exhibition / Curation'],['Year','2023. 03'],['Exhibition','Lanvin Golf Launch × Jang Junseok Solo Exhibition, Fantasiless']],
+      copy:['In 2023, we planned and staged Fantasiless, a solo exhibition by Jang Junseok marking the Lanvin Golf launch at The Handsome House Jeju.','A social media check-in event ran during the exhibition and drew more than 100 responses.'],
+      images:[['../assets/archive-fantasiless.webp','../assets/archive-fantasiless.jpg','The Handsome House Jeju — Lanvin Golf launch × Jang Junseok solo exhibition, Fantasiless']]
+    },
+    {
+      id:'lgu', num:'03', title:'LG U+ Gangnam',
+      meta:[['Client','LG U+'],['Scope','Corporate Space · Artwork Sourcing'],['Year','Archive'],['Focus','Participation in the \'Everyday Gap\' exhibition, Gangnam']],
+      copy:['We sourced artworks for \'Everyday Gap\', an exhibition held at LG U+ Gangnam.'],
+      images:[['../assets/archive-lgu-gangnam.webp','../assets/archive-lgu-gangnam.jpg','LG U+ Gangnam \'Everyday Gap\' exhibition — a white wall with three works: a red striped piece, a burgundy-and-red piece and a white monochrome piece']]
+    },
+    {
+      id:'nda', num:'04', title:'Major Korean Financial Institution (NDA — Confidential)',
+      meta:[['Client','Major Korean financial institution (name withheld)'],['Scope','Private Finance · VIP Program'],['Year','Confidential'],['Status','NDA — confidential project']],
+      copy:['We supported the VIP program of a major Korean financial institution as a confidential, NDA-covered project.','Under the agreement, the client name and project details are not disclosed.']
+    },
+    {
+      id:'wadiz', num:'05', title:'WADIZ',
+      meta:[['Client','WADIZ'],['Scope','Art Living Edition'],['Year','2025'],['Result','313% of funding goal']],
+      copy:['We designed and produced art living products; the WADIZ art living crowdfunding campaign reached 313% of its goal.','We propose artist IP and products whose demand has been proven in the market.'],
+    },
+    {
+      id:'vipgift', num:'06', title:'VIP BESPOKE ART GIFT & PACKAGING',
+      meta:[['Client','Confidential (NDA)'],['Scope','VIP Art Gift Edition · Packaging & Presentation'],['Edition','Private Commission'],['Note','Client and recipient details are confidential.']],
+      copy:['An art gift packaging project for a private VIP client. A mother-of-pearl moon jar object was set in a black satin-lined box, finished with a gold silk bojagi wrapping cloth and a jade butterfly norigae ornament.','VIP Art Gift Edition · Private Commission — client and recipient details remain confidential (NDA).'],
+      images:[['../assets/vip-gift-moonjar.webp','../assets/vip-gift-moonjar.jpg','Mother-of-pearl moon jar object in a black satin-lined box'],['../assets/vip-gift-bojagi.webp','../assets/vip-gift-bojagi.jpg','VIP gift packaging finished with a gold silk bojagi and a jade butterfly norigae']]
+    },
+    {
+      id:'interallia', num:'07', title:'Interallia Gallery',
+      meta:[['Client','Interallia Gallery'],['Scope','Gallery · Exhibition / Curation'],['Year','2013'],['Focus','Artwork sourcing plan · Budgeting · Artist sourcing by theme · DM production · Event planning']],
+      copy:['In 2013, we took charge of exhibition planning at Interallia Gallery, from sourcing plans and budgeting to artist sourcing by exhibition theme, DM production and opening event planning.'],
+      images:[['../assets/archive-interallia.webp','../assets/archive-interallia.jpg','2013 Interallia Gallery exhibition view']]
+    },
+    {
+      id:'lotte', num:'08', title:'Lotte Department Store — Konkuk Star City',
+      meta:[['Client','Lotte Department Store, Konkuk Star City'],['Scope','Department Store · Edition Exhibition'],['Year','2022'],['Focus','Lounge edition exhibition']],
+      copy:['In 2022, we planned the edition exhibition held in the lounge of Lotte Department Store Konkuk Star City.'],
+      images:[['../assets/archive-lotte-edition.webp','../assets/archive-lotte-edition.jpg','2022 Lotte Department Store Konkuk Star City lounge — edition exhibition view']]
+    },
+    {
+      id:'wolfkahn', num:'09', title:'Hyundai Department Store Trade Center — Wolf Kahn',
+      meta:[['Client','Hyundai Department Store Trade Center'],['Scope','Department Store · Exhibition — Topaz Hall 8F'],['Year','2008'],['Focus','8th anniversary exhibition · Wolf Kahn']],
+      copy:['A Wolf Kahn exhibition held at Topaz Hall 8F for the 8th anniversary of Hyundai Department Store Trade Center, showing the abstract expressionist master Wolf Kahn.'],
+      images:[['../assets/archive-wolf-kahn.webp','../assets/archive-wolf-kahn.jpg','Hyundai Department Store Trade Center 8th anniversary, Topaz Hall 8F — Wolf Kahn exhibition poster']]
+    },
+    {
+      id:'choi', num:'10', title:'Artist Management — Overseas Art Fairs & Exhibitions',
+      meta:[['Client','Artist Management'],['Scope','Artist Management · Overseas art fairs and exhibitions'],['Focus','Overseas art fair and exhibition liaison and management']],
+      copy:['We managed overseas art fair and exhibition liaison, including planning and on-site operation of large-scale installation works abroad.'],
+      images:[['../assets/archive-artist-managing.webp','../assets/archive-artist-managing.jpg','Large lotus installation — overseas art fair and exhibition']]
+    }
+  ];
+  var TOTAL = ('0' + WORKS.length).slice(-2);
+
+  var modal = document.getElementById('work-modal');
+  var modalBar = document.getElementById('modal-bar-label');
+  var modalMedia = document.getElementById('modal-media');
+  var modalTitle = document.getElementById('modal-title');
+  var modalCopy = document.getElementById('modal-copy');
+  var modalMeta = document.getElementById('modal-meta');
+  var modalScroll = document.getElementById('modal-scroll');
+  var modalClose = document.getElementById('modal-close');
+  var modalPrev = document.getElementById('modal-prev');
+  var modalNext = document.getElementById('modal-next');
+  var lastFocus = null;
+  var currentIndex = 0;
+
+  function buildImages(images){
+    modalMedia.innerHTML = '';
+    images.forEach(function(img, idx){
+      var fig = document.createElement('figure');
+      if (images.length === 3 && idx === 0) fig.className = 'modal-fig--full';
+      var pic = document.createElement('picture');
+      var src = document.createElement('source');
+      src.type = 'image/webp'; src.srcset = img[0];
+      var el = document.createElement('img');
+      el.src = img[1]; el.alt = img[2]; el.loading = 'lazy'; el.decoding = 'async';
+      pic.appendChild(src); pic.appendChild(el);
+      fig.appendChild(pic); modalMedia.appendChild(fig);
+    });
+  }
+
+  function openWork(id){
+    var i = WORKS.findIndex(function(w){ return w.id === id; });
+    if (i < 0) return;
+    var w = WORKS[i];
+    currentIndex = i;
+    modalBar.textContent = w.num + ' / ' + TOTAL + ' — ' + w.title;
+    modalTitle.textContent = w.title;
+    modalMeta.innerHTML = '';
+    w.meta.forEach(function(pair){
+      var row = document.createElement('div');
+      var dt = document.createElement('dt'); dt.textContent = pair[0];
+      var dd = document.createElement('dd'); dd.textContent = pair[1];
+      row.appendChild(dt); row.appendChild(dd); modalMeta.appendChild(row);
+    });
+    modalCopy.innerHTML = '';
+    w.copy.forEach(function(t){ var p = document.createElement('p'); p.textContent = t; modalCopy.appendChild(p); });
+
+    if (w.images && w.images.length){
+      modalMedia.className = 'modal-media' + (w.images.length === 3 ? ' modal-media--3' : (w.images.length === 1 ? ' modal-media--single' : '')) + (w.id === 'vipgift' ? ' modal-media--studio' : '') + (w.id === 'wolfkahn' ? ' modal-media--poster' : '') + (w.id === 'lgu' ? ' modal-media--wide' : '');
+      buildImages(w.images);
+    } else {
+      var tile = document.querySelector('[data-work="' + w.id + '"] .ph');
+      modalMedia.className = 'modal-media modal-media--ph';
+      modalMedia.innerHTML = '';
+      if (tile) {
+        var clone = tile.cloneNode(true);
+        clone.classList.add('modal-ph');
+        modalMedia.appendChild(clone);
+      }
+    }
+
+    var prev = WORKS[(i - 1 + WORKS.length) % WORKS.length];
+    var next = WORKS[(i + 1) % WORKS.length];
+    modalPrev.dataset.target = prev.id;
+    modalPrev.querySelector('span').textContent = prev.title;
+    modalNext.dataset.target = next.id;
+    modalNext.querySelector('span').textContent = next.title;
+
+    if (!modal.open) {
+      lastFocus = document.activeElement;
+      if (typeof modal.showModal === 'function') modal.showModal(); else modal.setAttribute('open','');
+      document.documentElement.classList.add('modal-open');
+    }
+    modalScroll.scrollTop = 0;
+    modalClose.focus();
+  }
+
+  function closeWork(){
+    if (modal.open) modal.close(); else modal.removeAttribute('open');
+    document.documentElement.classList.remove('modal-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.querySelectorAll('.work-tile').forEach(function(tile){
+    tile.addEventListener('click', function(){ openWork(tile.dataset.work); });
+    tile.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openWork(tile.dataset.work); }
+    });
+  });
+  modalClose.addEventListener('click', closeWork);
+  modal.addEventListener('click', function(e){ if (e.target === modal) closeWork(); });
+  modal.addEventListener('close', function(){
+    document.documentElement.classList.remove('modal-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  });
+  modalPrev.addEventListener('click', function(){ openWork(modalPrev.dataset.target); });
+  modalNext.addEventListener('click', function(){ openWork(modalNext.dataset.target); });
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var revealObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) { entry.target.classList.add('is-in'); revealObserver.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+    revealEls.forEach(function(el){ revealObserver.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-in'); });
+  }
+
+  /* ---------- Active nav link ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    var navObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          navLinks.forEach(function(a){
+            var on = a.getAttribute('href') === '#' + entry.target.id;
+            if (on) a.classList.add('is-active'); else a.classList.remove('is-active');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(s){ navObserver.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>

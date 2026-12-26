@@ -8,7 +8,12 @@
 <meta name="description" content="STILMARK(스틸마크) — B2B 아트 IP 솔루션. 검증된 대가·하이엔드 작가의 창작이 기업과 공간의 자산이 되도록 연결합니다. 기업 사옥·라운지·면세점·호텔 전시 기획, VIP 아트 기프트 &amp; IP, 원화 자문.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://stilmark.kr/">
+<link rel="alternate" hreflang="ko" href="https://stilmark.kr/">
+<link rel="alternate" hreflang="en" href="https://stilmark.kr/en/">
+<link rel="alternate" hreflang="x-default" href="https://stilmark.kr/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="STILMARK">
 <meta property="og:title" content="STILMARK — B2B ART IP SOLUTION">
 <meta property="og:description" content="STILMARK — B2B Art IP Solution. Curating contemporary art for corporate and public spaces. ART LEAVES A MARK.">
@@ -129,6 +134,18 @@ ol,ul{padding:0;list-style:none}
   transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease);
 }
 .site-nav a:hover::after,.site-nav a:focus-visible::after,.site-nav a.is-active::after{transform:scaleX(1)}
+
+/* language switch */
+.header-right{display:flex;align-items:center;gap:clamp(12px,1.8vw,28px);min-width:0}
+.lang-switch{
+  display:flex;align-items:center;gap:7px;flex:none;
+  padding-left:clamp(12px,1.8vw,28px);border-left:1px solid rgba(0,0,0,.22);
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;line-height:1;
+}
+.lang-switch a,.lang-switch .lang-current{display:inline-block;padding:8px 0;text-decoration:none;color:rgba(0,0,0,.42);transition:color .3s var(--ease)}
+.lang-switch a:hover,.lang-switch a:focus-visible{color:var(--black)}
+.lang-switch .lang-current{color:var(--black);font-weight:700}
+.lang-switch .lang-sep{color:rgba(0,0,0,.28);font-weight:400}
 
 /* ---------- hero ---------- */
 .hero{
@@ -565,6 +582,12 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   .brand img{height:14px}
   .site-nav{gap:clamp(7px,2vw,14px)}
   .site-nav a{font-size:9px;letter-spacing:.06em;padding:6px 0}
+  .site-header{gap:6px}
+  .header-right{gap:6px}
+  .site-nav{gap:4px}
+  .site-nav a{font-size:8px;letter-spacing:.05em}
+  .lang-switch{gap:3px;padding-left:0;border-left:none;font-size:8px;letter-spacing:.05em}
+  .lang-switch a,.lang-switch .lang-current{padding:6px 0}
   .hero{min-height:560px}
   .hero-top{font-size:9.5px;letter-spacing:.09em;flex-wrap:wrap;gap:4px 14px}
   .hero-ko{font-size:clamp(1rem,4.6vw,1.5rem)}
@@ -624,6 +647,11 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   .modal-media--3 figure:not(:first-child) img{aspect-ratio:1/1}
   .modal-meta > div{grid-template-columns:82px minmax(0,1fr)}
 }
+@media (max-width:370px){
+  .site-header,.header-right{gap:4px}
+  .site-nav{gap:3px}
+  .site-nav a,.lang-switch{font-size:8px;letter-spacing:.01em}
+}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
   .js .reveal{opacity:1;transform:none}
@@ -637,13 +665,20 @@ dialog.work-modal::backdrop{background:rgba(0,0,0,.84)}
   <a class="brand" href="#top" aria-label="STILMARK — 맨 위로">
     <img src="assets/wordmark-black.png" alt="STILMARK" width="1480" height="180">
   </a>
-  <nav class="site-nav" aria-label="주요 메뉴">
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#work">Work</a>
-    <a href="#press">Press</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="header-right">
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#press">Press</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Language">
+      <span class="lang-current" aria-current="true">KR</span>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <a href="/en/" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
 </header>
 
 <main>
